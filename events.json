@@ -7309,6 +7309,31 @@
     "en": "42 state attorneys general move to block Character.ai's auction of 21 million users' private chats"
    },
    "src": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
+  },
+  {
+   "d": "2026-11-28",
+   "r": "us",
+   "c": "policy",
+   "p": 3,
+   "t": {
+    "zh": "OpenAI 反诉苹果，AI 硬件商业机密之争升级为双向诉讼",
+    "ja": "OpenAIがAppleを反訴、AIデバイスの営業秘密めぐり",
+    "en": "OpenAI countersues Apple over AI hardware trade secrets"
+   },
+   "src": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+  },
+  {
+   "d": "2026-11-28",
+   "r": "cn",
+   "c": "oss",
+   "p": 3,
+   "t": {
+    "zh": "中国电信开源 285B 大模型 Xing4.1，全程只用 8192 张昇腾芯片训练",
+    "ja": "中国電信が285BモデルXing4.1を公開、昇騰910C 8192枚のみで学習",
+    "en": "China Telecom open-sources 285B model Xing4.1, trained entirely on 8,192 Ascend chips"
+   },
+   "src": "https://www.qbitai.com/2026/11/513535.html",
+   "ind": "code"
   }
  ]
 }
