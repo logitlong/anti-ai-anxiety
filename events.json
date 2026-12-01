@@ -7232,6 +7232,21 @@
     "ja": "AI株が全面安：NVIDIAは1日で14%下落、ナスダックとS&P500は調整局面入り",
     "en": "AI stocks plunge: Nvidia falls 14% in a day as the Nasdaq and S&P 500 enter correction territory"
    },
+   "f": {
+    "zh": "英伟达单日跌 14%，大家慌 AI 泡沫终于破了、大盘要跟着崩",
+    "ja": "NVIDIAが1日で14%下落し、AIバブルがついに弾け、市場全体が崩れるのではと慌てた",
+    "en": "Nvidia fell 14% in a day, and people panicked that the AI bubble had finally burst and the market would follow"
+   },
+   "o": {
+    "zh": "一周后 AI 股反弹，标普创下 2025 年 4 月以来最好一周，所谓崩盘没来",
+    "ja": "1週間後にAI株は反発し、S&Pは2025年4月以来の最高の週となり、言われた暴落は来なかった",
+    "en": "A week later AI stocks rebounded, the S&P had its best week since April 2025, and the feared crash never came"
+   },
+   "life": {
+    "zh": "约 1 周",
+    "ja": "約1週間",
+    "en": "~1 week"
+   },
    "src": "https://www.barrons.com/articles/stock-movers-affd1759",
    "ind": "fin"
   },
@@ -7284,6 +7299,21 @@
     "ja": "辞任から11日で黄仁勲が復職：NVIDIA取締役会が全会一致でCEOに復帰",
     "en": "Jensen Huang reinstated 11 days after resigning: Nvidia board unanimously restores him as CEO"
    },
+   "f": {
+    "zh": "黄仁勋突然辞职，大家慌英伟达群龙无首、AI 龙头要动荡",
+    "ja": "黄仁勲氏の突然の辞任で、NVIDIAが指導者を失いAIの旗手が揺らぐのではと慌てた",
+    "en": "Huang suddenly resigned, and people panicked that Nvidia had lost its leader and the AI frontrunner would wobble"
+   },
+   "o": {
+    "zh": "董事会 11 天后全票恢复其 CEO 职务，人回来了，公司照常运转",
+    "ja": "取締役会が11日後に全会一致でCEO職への復帰を決め、本人が戻って会社は通常通り動いている",
+    "en": "The board unanimously reinstated him as CEO 11 days later — he is back and the company runs as usual"
+   },
+   "life": {
+    "zh": "约 2 周",
+    "ja": "約2週間",
+    "en": "~2 weeks"
+   },
    "src": "https://www.aljazeera.com/economy/2026/11/23/nvidia-board-reinstates-jensen-huang-as-ceo"
   },
   {
@@ -7333,6 +7363,31 @@
     "en": "China Telecom open-sources 285B model Xing4.1, trained entirely on 8,192 Ascend chips"
    },
    "src": "https://www.qbitai.com/2026/11/513535.html",
+   "ind": "code"
+  },
+  {
+   "d": "2026-11-30",
+   "r": "us",
+   "c": "voice",
+   "p": 4,
+   "t": {
+    "zh": "Anthropic 主动踩刹车：下一代模型预训练推迟至少六周，呼吁立法限速",
+    "ja": "Anthropicが自らブレーキ：次世代モデルの事前学習を少なくとも6週間延期、法による速度制限を求める",
+    "en": "Anthropic hits its own brakes: next frontier pretraining delayed at least six weeks, calls for legal speed limits"
+   },
+   "src": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+  },
+  {
+   "d": "2026-11-30",
+   "r": "us",
+   "c": "shutdown",
+   "p": 3,
+   "t": {
+    "zh": "11 月 30 日关停日：Sonnet 4.5 退役、OpenAI 关掉 Agent Builder",
+    "ja": "11月30日は終了の日：Sonnet 4.5が引退、OpenAIがAgent Builderを閉鎖",
+    "en": "November 30 shutdown day: Sonnet 4.5 retires, OpenAI closes Agent Builder"
+   },
+   "src": "http://toolnavs.com/article/3856-nov-30-ai-shutdown-day-sonnet-45-retires-agent-builder-closes-five-models-delist",
    "ind": "code"
   }
  ]

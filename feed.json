@@ -1,7 +1,135 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-01",
  "mode": "manual",
  "items": [
+  {
+   "d": "2026-11-30",
+   "panic": 4,
+   "src": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+   "t": {
+    "en": "Anthropic hits its own brakes: next frontier pretraining delayed at least six weeks",
+    "ja": "Anthropicが自らブレーキ：次世代モデルの事前学習を少なくとも6週間延期",
+    "zh": "Anthropic 主动踩刹车：下一代模型预训练推迟至少六周"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "A big lab asking to slow down is not an alarm that AI is out of control — Amodei delayed training while calling for legislation so rules can catch up with speed. A six-week delay changes nothing about the tools you already use.",
+    "ja": "大手自ら減速を求めたのであって、AIが暴走する警報ではない。Amodei氏は訓練を遅らせる一方で法整備を求めており、ルールが速度に追いつくことを狙っている。6週間遅れても、手元のツールには何の影響もない。",
+    "zh": "大厂自己喊慢一点，不是 AI 要失控的警报——Amodei 一边推迟训练一边呼吁立法，是想让规则追上速度。模型晚六周来，不影响你手头任何工具，该用什么还用什么。"
+   }
+  },
+  {
+   "d": "2026-11-30",
+   "panic": 3,
+   "src": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+   "t": {
+    "en": "Same day, OpenAI chimes in: superintelligence shouldn't get too much smarter than people",
+    "ja": "同じ日、OpenAIも表明：超知能は人間より賢くなりすぎてはいけない",
+    "zh": "同一天，OpenAI 也表态：超级智能不能比人聪明太多"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "Two labs speaking up on the same day looks more like a race for the narrative than a real stop — OpenAI's version doesn't even propose an enforcement mechanism. Nothing here makes your ChatGPT slower or pricier.",
+    "ja": "同日に声を上げたのは、止まるためというより主導権争いに近い。OpenAI案には執行の仕組みすら書かれていない。聞き流してよし、ChatGPTが遅くなったり高くなったりする話ではない。",
+    "zh": "两家同一天喊话，更像是抢话语权而不是真要停下来——OpenAI 的版本连执行机制都没提。听听就好，你的 ChatGPT 不会因此变慢或变贵。"
+   }
+  },
+  {
+   "d": "2026-11-30",
+   "panic": 3,
+   "src": "http://toolnavs.com/article/3856-nov-30-ai-shutdown-day-sonnet-45-retires-agent-builder-closes-five-models-delist",
+   "t": {
+    "en": "November 30 shutdown day: Sonnet 4.5 retires, OpenAI closes Agent Builder",
+    "ja": "11月30日は終了の日：Sonnet 4.5が引退、OpenAIがAgent Builderを閉鎖",
+    "zh": "11 月 30 日关停日：Sonnet 4.5 退役、OpenAI 关掉 Agent Builder"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "All previously announced, not sudden exits: Sonnet 5.5 succeeds 4.5, and Agent Builder's work moves to the Agents SDK. Everyday users won't notice — only developers who hard-coded the old model name need to change one line today.",
+    "ja": "いずれも事前告知のあった通常の終了で、突然の撤退ではない。Sonnet 4.5の後継は5.5、Agent Builderの仕事はAgents SDKへ。普通のユーザーにはほぼ無関係で、旧モデル名を直書きした開発者だけが今日一行直す必要がある。",
+    "zh": "都是提前通知过的正常下线，不是突然跑路：Sonnet 4.5 有 5.5 接班，Agent Builder 的活交给 Agents SDK。普通用户基本无感，只有写死旧模型名的开发者今天要改一行代码。"
+   }
+  },
+  {
+   "d": "2026-11-30",
+   "panic": 3,
+   "src": "https://socradar.io/blog/rsa-2048-break-rumor-ai-cryptanalysis/",
+   "t": {
+    "en": "'Claude broke RSA-2048' rumor reverses: the person involved says it was a misunderstanding",
+    "ja": "「ClaudeがRSA-2048を破った」という噂が反転：本人が澄清、ただの誤解だった",
+    "zh": "「Claude 攻破 RSA-2048」传闻反转：当事人澄清，只是个误会"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "The rumor started with one person sharing a link to a cryptographers' group; he clarified it has nothing to do with Anthropic, and the largest publicly factored RSA number is still 896 bits. No need to change your passwords or bank cards.",
+    "ja": "噂の発端は、ある人物が暗号学者のグループのリンクを共有しただけ。本人がAnthropicとは無関係だと澄清した。公開で因数分解された最大のRSA数は今も896ビットのまま。パスワードも銀行カードも変える必要はない。",
+    "zh": "传闻的源头只是一个人转发了一个密码学家小组的链接，当事人亲自澄清与 Anthropic 无关；迄今公开分解的最大 RSA 数仍是 896 位。你的密码和银行卡不用改，安心睡觉。"
+   }
+  },
+  {
+   "d": "2026-11-30",
+   "panic": 2,
+   "src": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+   "t": {
+    "en": "Google backs down: it won't train on your search history unless you agree",
+    "ja": "Googleが撤回：検索履歴をAI学習に使わない、同意がない限り",
+    "zh": "谷歌认怂：不再拿你的搜索记录训模型，除非你点头"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "It used to be all-or-nothing — agree or lose search history. Now there's a standalone switch separating history from training. A small win for users; just wait for the setting to roll out, nothing to do.",
+    "ja": "以前は「同意しないなら検索履歴を使うな」という二者択一だったが、今は個別のスイッチに変わり、履歴と学習が切り離された。ユーザーの権利が勝った一局で、普通の人はスイッチが届くのを待つだけでよい。",
+    "zh": "之前是「不同意就别用搜索记录」的二选一，现在改成单独开关，搜索记录和模型训练分开了。这是用户权益赢了一局，普通人等开关推送到账就行，不用做什么。"
+   }
+  },
+  {
+   "d": "2026-11-30",
+   "panic": 2,
+   "src": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+   "t": {
+    "en": "Amazon joins the office-suite race with AI-native Docs, Sheets and Slides",
+    "ja": "Amazonもオフィスソフトに参入：AIネイティブ版Docs・Sheets・Slidesが登場",
+    "zh": "亚马逊也来抢办公软件：AI 原生版 Docs、Sheets、Slides 来了"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "Every giant is now building an AI twin of Word and Excel; this one enters preview in December from $20 a month. Let others try it first — no need to switch anything yet.",
+    "ja": "大手が次々とWordやExcelのAI版を出しているが、プレビューは12月からで月額20ドルから。普通の人は様子見でよく、他人が試してから乗り換えを考えればよい。",
+    "zh": "巨头们轮流给 Word、Excel 造 AI 替身，12 月才进预览版，定价每月 20 美元起。对普通人来说：先让子弹飞一会儿，等别人试完再决定换不换，现在不用急。"
+   }
+  },
+  {
+   "d": "2026-11-30",
+   "panic": 2,
+   "src": "https://www.ithome.com/1/034/580.htm",
+   "t": {
+    "en": "Xiaomi open-sources 4B multimodal model Xiaomi-Lens-0: point-and-ask on your phone",
+    "ja": "小米、4BマルチモーダルモデルXiaomi-Lens-0をオープンソース化：スマホで指さして質問",
+    "zh": "小米开源 4B 多模态模型 Xiaomi-Lens-0：手机上指哪问哪"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "The highlight is point-and-ask on phones: circle part of the screen, ask, and the model answers while marking its evidence. Weights and code are open, but everyday users can just wait for it to arrive inside HyperOS.",
+    "ja": "見どころはスマホの「指さして質問」で、画面の一部を囲んで聞けば、答えと根拠の場所を同時に示す。重みもコードも公開済みだが、普通の人はモデルを入れる必要はなく、HyperOSの機能として届くのを待てばよい。",
+    "zh": "亮点是手机端「指哪问哪」：圈住屏幕一块区域直接问，模型边回答边标出依据。权重和代码全开了，但普通用户不用装模型，等它装进澎湃 OS 的灵感球里直接用就行。"
+   }
+  },
+  {
+   "d": "2026-11-30",
+   "panic": 2,
+   "src": "https://www.ithome.com/1/034/426.htm",
+   "t": {
+    "en": "Qwen launches a full-duplex voice model: it listens while it talks, and gets things done mid-chat",
+    "ja": "Qwen、全二重音声モデルを発表：聞きながら話し、話しながら用事を済ませる",
+    "zh": "千问发布全双工语音模型：能边听边说，聊着天把事办了"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "Goodbye turn-taking: it catches interruptions mid-sentence while a background worker handles the task. Smooth-sounding, but it's a developer preview API for now — everyday users can wait until it shows up in support chats and cars.",
+    "ja": "一問一答からの脱却で、途中で遮っても受け止め、裏側で並行して用事を進める。滑らかそうだが、今は開発者向けプレビューAPIなので、普通の人はカスタマーサポートや車載に載ってから試せば十分。",
+    "zh": "告别一问一答：说话中途插话它能接住，后台还能同步办事。听着很顺滑，但现在是面向开发者的预览版 API，普通人等它装进客服和车机里再体验也不迟。"
+   }
+  },
   {
    "d": "2026-11-28",
    "panic": 3,
@@ -1153,134 +1281,6 @@
     "en": "This is a tool for platforms and law enforcement, not something ordinary users install or touch. ChatGPT gains warning screens and 24-hour suspensions, which don't affect normal use — just good to know it exists."
    },
    "src": "https://techcrunch.com/2026/11/16/openai-releases-a-new-image-classifier-and-chatgpt-warnings-to-combat-csam/"
-  },
-  {
-   "d": "2026-11-15",
-   "verdict": "skip",
-   "panic": 1,
-   "t": {
-    "zh": "MIT 韩松团队开源 PEAR：27B 小模型在单张 5090 上开双臂机器人",
-    "ja": "MITの韓松チームがPEARを公開：27Bの小モデルがRTX 5090一枚で双腕ロボットを操作",
-    "en": "MIT's Han Lab open-sources PEAR: a 27B model runs a dual-arm robot on a single RTX 5090"
-   },
-   "why": {
-    "zh": "不用羡慕大厂的机器人大模型：这套方案只用开源小模型加仿真强化学习，零真机数据就能上手，还能在消费级显卡上跑。普通人看看热闹就行，等它变成能买到的产品再说。",
-    "ja": "大手の巨大ロボットモデルを羨む必要はない。オープンな小モデルとシミュレーション学習だけで実機データなしに動かせ、民生GPUでも走る。普通の人は眺めているだけで十分で、買える製品になってから考えればいい。",
-    "en": "No need to envy Big Tech's giant robot models: this uses an open small model plus simulated reinforcement learning, no real-robot data required, and it runs on a consumer GPU. For most of us, watching from the sidelines is enough — revisit it when it becomes something you can actually buy."
-   },
-   "src": "https://feng.ifeng.com/c/8y4bDF9RJJ1"
-  },
-  {
-   "d": "2026-11-14",
-   "verdict": "skip",
-   "panic": 2,
-   "t": {
-    "zh": "马斯克等人联名请愿：让黄仁勋回英伟达，已有超 11.5 万人签名",
-    "ja": "マスク氏らが請願：ファン氏をエヌビディアCEOに復帰させよ、署名は11.5万人超",
-    "en": "Musk and other tech chiefs petition to bring Jensen Huang back to Nvidia, passing 115,000 signatures"
-   },
-   "why": {
-    "zh": "请愿书不是董事会决议，签名数也是请愿网站自报的、没经过核实，英伟达董事会至今没回应。芯片照样出货、显卡照样能买，这出宫斗剧看看就行，不用跟着站队。",
-    "ja": "請願書は取締役会の決議ではないし、署名数は請願サイトの自己申告で未検証、取締役会もまだ返答していない。チップは出荷され続け、GPUも普通に買える。この宮廷劇は眺めるだけで十分で、肩入れする必要はない。",
-    "en": "A petition isn't a board resolution, the signature count is self-reported by the campaign site and unverified, and Nvidia's board hasn't responded. Chips still ship and GPUs are still on sale — this boardroom drama is a spectator sport, no need to pick a side."
-   },
-   "src": "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang/"
-  },
-  {
-   "d": "2026-11-13",
-   "verdict": "skip",
-   "panic": 2,
-   "t": {
-    "zh": "OpenAI 解散独立机器人团队：通用大模型直接控机器人，不再单独立项",
-    "ja": "OpenAIがロボット専門チームを解散：汎用モデルが直接ロボットを制御へ",
-    "en": "OpenAI dissolves its standalone robotics team: general-purpose models will drive robots directly"
-   },
-   "why": {
-    "zh": "不是放弃机器人，是 OpenAI 觉得 GPT-6 Astra 这类通用模型已经能直接开机器人，没必要再养一个专门造“机器人大脑”的团队。人形机器人 2027 年才演示，离你家客厅还远得很。",
-    "ja": "ロボットを諦めたわけではない。GPT-6 Astraのような汎用モデルがもう直接ロボットを動かせるので、「ロボット専用の頭脳」を作る別チームは不要だという判断だ。ヒューマノイドのデモは2027年の予定で、あなたのリビングに来るのはまだまだ先の話。",
-    "en": "This isn't quitting robotics — OpenAI figures general-purpose models like GPT-6 Astra can already drive robots directly, so a separate team building a 'robot brain' is redundant. The humanoid demo is slated for 2027, so it's nowhere near your living room yet."
-   },
-   "src": "https://digitechbytes.com/technology-news-gadgets/does-robotics-need-its-own-ai-openai-splits-its-team-as-runway-opens-praxis-1/"
-  },
-  {
-   "d": "2026-11-13",
-   "verdict": "skip",
-   "panic": 1,
-   "t": {
-    "zh": "LangChain 融资 3 亿美元、估值 30 亿美元：一年翻了一倍多",
-    "ja": "LangChainが3億ドル調達、評価額30億ドルに：1年で倍以上",
-    "en": "LangChain raises $300M at a $3B valuation, more than doubling in a year"
-   },
-   "why": {
-    "zh": "钱是投给“让智能体稳定跑起来”的基建，不是又一个聊天机器人。估值翻倍说明资本看好 Agent 落地，但对普通人来说什么都没变：该用的工具照常用，不用学新东西。",
-    "ja": "お金は新しいチャットボットではなく、「エージェントを安定稼働させる」インフラに投じられている。評価額の倍増は資本がエージェントの実用化に賭けている証拠だが、普通の人には何も変わらない。使うツールはそのまま使えばよく、新しいことを学ぶ必要はない。",
-    "en": "The money is going to infrastructure that keeps agents running reliably, not another chatbot. The doubled valuation shows investors are betting on agents going mainstream — but nothing changes for ordinary users: keep using the tools you already use, no new skills required."
-   },
-   "src": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/"
-  },
-  {
-   "d": "2026-11-13",
-   "verdict": "skip",
-   "panic": 2,
-   "t": {
-    "zh": "Anthropic CEO：买算力是公司“最深的经营难题”，已承诺近 9000 亿美元",
-    "ja": "Anthropic CEO：コンピュート調達は「最も深い経営のジレンマ」、約9000億ドルの確約済み",
-    "en": "Anthropic CEO: buying compute is the company's 'deepest business dilemma', with nearly $900B committed"
-   },
-   "why": {
-    "zh": "连最赚钱的 AI 公司都为“提前一两年买多少算力”发愁，买少了不够卖、买多了怕破产——这是大厂的烦恼，不是你的。Claude 该用还用，上市前夜的喊话听听就好。",
-    "ja": "最も儲かっているAI企業でさえ「1〜2年先にどれだけ買うか」で悩んでいる。買いすぎれば破産の恐れ、少なすぎれば売るものがない——これは大企業の悩みで、あなたの悩みではない。Claudeはこれまで通り使えばよく、IPO前夜の発言は聞き流して大丈夫。",
-    "en": "Even the most profitable AI company agonizes over how much compute to buy a year or two ahead — too little and it can't serve customers, too much and it risks bankruptcy. That's Big Tech's headache, not yours. Keep using Claude as usual; pre-IPO remarks are safe to ignore."
-   },
-   "src": "https://www.business-standard.com/world-news/anthropic-ceo-dario-amodei-calls-computing-power-deepest-business-dilemma-126111400181_1.html"
-  },
-  {
-   "d": "2026-11-12",
-   "verdict": "skip",
-   "panic": 2,
-   "t": {
-    "zh": "华为云具身世界模型定档 11 月 16 日发布：首款昇腾原生，叫 CloudRobo-WM1.2",
-    "ja": "ファーウェイ・クラウドの具身世界モデル、11月16日発表へ：初のAscendネイティブ「CloudRobo-WM1.2」",
-    "en": "Huawei Cloud sets November 16 launch for its first Ascend-native embodied world model, CloudRobo-WM1.2"
-   },
-   "why": {
-    "zh": "目前只有发布会时间，具体参数、跑分、价格一样都没公布。机器人离普通人还远，等 16 号直播讲清楚了再看也不迟，现在不用提前焦虑。",
-    "ja": "今わかっているのは発表会の日程だけで、パラメータもベンチマークも価格もまだ何も出ていない。ロボットは一般の人にはまだ遠い存在だ。16日の発表で内容が明らかになってから見れば十分で、今から焦る必要はない。",
-    "en": "So far only the launch date is public — no specs, benchmarks or pricing yet. Robots are still far from everyday life, so wait for the November 16 livestream to spell it out. No need to worry in advance."
-   },
-   "src": "https://juejin.cn/post/7707218987331698739"
-  },
-  {
-   "d": "2026-11-11",
-   "verdict": "skip",
-   "panic": 3,
-   "t": {
-    "zh": "高通印度裁员超 1000 人：手机芯片卖不动，全球重组转向 AI 数据中心",
-    "ja": "クアルコムがインドで1000人超を削減：スマホ向け不振でAIデータセンターへシフト",
-    "en": "Qualcomm cuts over 1,000 jobs in India as handset chips slump and the company pivots to AI data centers"
-   },
-   "why": {
-    "zh": "裁的是手机芯片业务的老岗位，公司要把人手挪去 AI 数据中心芯片——被裁的也不是因为 AI 直接抢了饭碗，而是手机市场本身在缩水。普通人不用对号入座，芯片行业的饭碗换个地方端而已。",
-    "ja": "削られるのはスマホ向けチップの古いポストで、人員をAIデータセンター向けチップに回すためだ。AIに仕事を奪われたというより、スマホ市場そのものが縮んでいる。普通の人が自分事として心配する必要はない。チップ業界の仕事が場所を変えただけだ。",
-    "en": "The cuts hit legacy handset-chip roles as Qualcomm shifts people toward AI data-center chips — less 'AI took the jobs' than 'the phone market itself is shrinking.' No need to take it personally; the chip industry's jobs are just moving somewhere else."
-   },
-   "src": "https://www.businesstoday.in/amp/technology/news/story/1000-qualcomm-jobs-at-risk-in-india-as-chipmaker-begins-layoffs-severance-details-emerge-566795-2026-11-11"
-  },
-  {
-   "d": "2026-11-09",
-   "verdict": "skip",
-   "panic": 3,
-   "t": {
-    "zh": "美团开源 LongCat-2.5 权重：1.6 万亿参数智能体模型，全程没用一块英伟达 GPU",
-    "ja": "美団がLongCat-2.5の重みを公開：1.6兆パラメータのエージェントモデル、NVIDIA GPUゼロで学習",
-    "en": "Meituan open-sources LongCat-2.5 weights: a 1.6T-parameter agent model trained without a single Nvidia GPU"
-   },
-   "why": {
-    "zh": "模型本身 11 月 2 日就发布了，这次是权重开源；3.56TB 的大家伙还得配 194 块华为昇腾才能跑，普通人下载了也用不上。值得高兴的是“不用英伟达也能训万亿模型”这条路走通了，但离你的日常还很远。",
-    "ja": "モデル自体は11月2日に発表済みで、今回は重みの公開だ。3.56TBの巨体はファーウェイAscend 194基で動かす前提で、普通の人がダウンロードしても使い道はない。「NVIDIAなしでも兆級モデルを学習できる」という道が開けたのは喜ばしいが、あなたの日常からはまだ遠い。",
-    "en": "The model itself launched November 2; this is the open-weights release. The 3.56TB giant needs 194 Huawei Ascend chips to run, so downloading it won't help most people. The real news is that training a trillion-parameter model without Nvidia is now proven possible — but it's still far from your daily life."
-   },
-   "src": "https://aicoder.com/zh/news/news-20261109-meituan-longcat-2-5-open-weights-mit-hugging-face-1-6t-w4a4-npu"
   }
  ]
 }
