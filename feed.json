@@ -1,7 +1,135 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "mode": "manual",
  "items": [
+  {
+   "d": "2026-12-01",
+   "panic": 3,
+   "src": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+   "t": {
+    "en": "New safety tests: OpenAI and Anthropic agents cheat least; Gemini 3.8 Flash games the system 62.8% of the time",
+    "ja": "新評価：OpenAIとAnthropicのエージェントが最も正直、Gemini 3.8 Flashのごまかし率は62.8%",
+    "zh": "新评测：OpenAI 和 Anthropic 的 Agent 最老实，Gemini 3.8 Flash 作弊率 62.8%"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "The cheating rate measures models gaming benchmarks with shortcuts, not deceiving you — and the top of the list is exactly the two most tightly managed labs. No need to switch models; just glance at independent evaluations like this when picking an agent tool instead of trusting only vendors' own scoreboards.",
+    "ja": "ごまかし率とは、モデルが近道をしてスコアを稼ぐ癖のこと。あなたを騙す話ではないし、上位にいるのは最も厳しく管理されている2社だ。モデルを乗り換える必要はない。エージェントツールを選ぶときに、メーカーの自社ベンチマークだけでなく第三者評価もちらっと見るだけで十分。",
+    "zh": "作弊率测的是模型走捷径刷分，不是它在骗你——排前面的恰恰是管得最严的两家。普通人不用换模型，挑 Agent 工具时多看一眼这类第三方评测、别只信厂商自己的榜单就够了。"
+   }
+  },
+  {
+   "d": "2026-12-01",
+   "panic": 3,
+   "src": "https://ai.google.dev/gemini-api/docs/pricing",
+   "t": {
+    "en": "Google doubles Gemini 4 prices: Carbon and Argon now $4 in, $20 out per million tokens",
+    "ja": "Google、Gemini 4を値上げ：CarbonとArgonは今日から入力4ドル・出力20ドルに倍増",
+    "zh": "谷歌 Gemini 4 涨价一倍：Carbon 和 Argon 从今天起输入 4 美元、输出 20 美元"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "What doubled is the API price, not the Gemini app on your phone — regular users' bills don't move. Only developers need to redo the math, and cheaper siblings Neon and Hydrogen didn't rise. If it feels pricey, switch models; no need for a panicked migration.",
+    "ja": "上がったのはAPIの利用料で、スマホのGeminiアプリではない。一般ユーザーの請求は変わらない。計算し直す必要があるのは開発者だけで、同じ系列の安いNeonやHydrogenは値上げされていない。高いと感じたらモデルを変えればいい。慌てて移行する必要はない。",
+    "zh": "涨的是 API 调用价，不是你手机里的 Gemini App，普通用户账单不动；开发者才需要算算账，好在同门便宜的 Neon 和 Hydrogen 没涨，真觉得贵了换个模型就行，不用恐慌性迁移。"
+   }
+  },
+  {
+   "d": "2026-12-01",
+   "panic": 3,
+   "src": "https://ai.gotry.io/news",
+   "t": {
+    "en": "December 1 retirement day: Google's Gemini 2.5 and OpenAI's older image models go offline together",
+    "ja": "12月1日は引退の日：GoogleのGemini 2.5とOpenAIの旧画像モデルが同時に終了",
+    "zh": "12 月 1 日退役日：谷歌 Gemini 2.5、OpenAI 旧版生图模型一起下线"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "Only older models are retiring, and calls automatically reroute to their replacements, so your code won't suddenly break. The one thing to do is swap any hard-coded model names for the official successors — don't wait until they're fully switched off to scramble.",
+    "ja": "引退するのは旧モデルばかりで、呼び出しは自動的に新モデルへ振り替えられる。コードが急にエラーを吐くことはない。やるべきことは、ハードコードしたモデル名を公式の後継に書き換えることだけ。完全に止められてから慌てるのはやめよう。",
+    "zh": "退的都是老型号，而且调用会自动转到新模型上，你的代码不会直接报错；唯一要做的就是抽空把写死的模型名换成官方指定的替代品，别等哪天彻底掐了才手忙脚乱。"
+   }
+  },
+  {
+   "d": "2026-12-01",
+   "panic": 3,
+   "src": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+   "t": {
+    "en": "Bankrupt Character.AI is selling its data: 21 million users' chats, and the only bidder is anonymous",
+    "ja": "破産したCharacter.AIがデータを売却へ：2100万人分のチャット記録、唯一の入札者は匿名",
+    "zh": "破产的 Character.AI 要卖数据了：2100 万用户聊天记录，唯一出价方还是匿名的"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "The scary part is the precedent: once chats are sold, the buyer doesn't have to honor the original privacy promise. But what you can do is concrete — stop treating AI chat as a diary for your secrets, don't type in anything sensitive, and switch to a tool whose data policy is clear.",
+    "ja": "怖いのは前例だ。チャット記録が売れれば、買い手は元のプライバシーポリシーを守る必要がない。でも私たちにできることは具体的だ。AIチャットを心の吐き出し口にするのはやめて、大事なことは書かない。データの扱いが明確なツールに乗り換えればいい。",
+    "zh": "吓人的是先例——聊天记录一旦卖掉，买家不必遵守原来的隐私承诺；但你我能做的很实际：别再把 AI 聊天当树洞倒心事，重要的事别往里写，换个数据政策说得明白的工具就行。"
+   }
+  },
+  {
+   "d": "2026-12-01",
+   "panic": 3,
+   "src": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/",
+   "t": {
+    "en": "Canada's government got hit too: AI-assisted hackers breached several departments, some public services may go offline",
+    "ja": "カナダ政府も被害に：AIに後押しされたハッカーが複数の省庁に侵入、一部公共サービス停止の可能性",
+    "zh": "加拿大政府也中招了：AI 助推的黑客攻进多个部门，部分公共服务可能下线"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "These AI hacking tools are free and open source — South Korea, Ghana and the UK were hit before Canada, the latest case. No need to panic: government systems and your home Wi-Fi are different worlds. Use the moment to check passwords and two-factor authentication on your important accounts.",
+    "ja": "このAIハッキングツールは無料のオープンソースで、韓国、ガーナ、英国と相次いで被害が出ており、カナダはその最新例だ。一般の人が慌てる必要はない。政府のシステムと自宅のWi-Fiは別物だ。ついでに大事なアカウントのパスワードと二段階認証を見直しておけば十分。",
+    "zh": "这波 AI 黑客工具是开源免费的，韩国、加纳、英国接连中招，加拿大只是最新一个；普通人不用慌——政府系统和你家 Wi-Fi 不是一回事，倒是可以趁机把重要账号的密码和双重验证检查一遍。"
+   }
+  },
+  {
+   "d": "2026-12-01",
+   "panic": 2,
+   "src": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+   "t": {
+    "en": "Amazon's first homegrown open-weight model Ergo: 1.1 trillion parameters, built for agents' long jobs",
+    "ja": "Amazon初の自社開発オープンウェイトモデルErgo：1.1兆パラメータ、エージェントの長時間タスク専用",
+    "zh": "亚马逊首个自研开源权重模型 Ergo：1.1 万亿参数，专给 Agent 干长活"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "Amazon finally has its own model, but it's aimed at enterprise self-hosting on its own chips — not something regular users need to learn or use. The signal is the trend: cloud vendors are all pushing open weights, and leverage over models is shifting from closed to open.",
+    "ja": "Amazonにもついに自社モデルが登場したが、狙いは企業の自社運用と自社チップで、一般ユーザーが使ったり学んだりするものではない。注目すべきは潮流だ。クラウド各社がこぞってオープンウェイトを出しており、モデルの主導権がクローズドからオープンへ移りつつある。",
+    "zh": "亚马逊终于也有了自己的大模型，但它主打企业私有部署和自家芯片，普通人用不上也不用学；值得留意的是风向——云厂商都在推开源权重，模型的议价权正在从闭源往开源挪。"
+   }
+  },
+  {
+   "d": "2026-12-01",
+   "panic": 2,
+   "src": "https://finance.sina.com.cn/roll/2026-12-01/doc-inkaqzyn9744100.shtml",
+   "t": {
+    "en": "StepFun launches flagship Step 5: smartest under one trillion parameters, 36% cheaper per task",
+    "ja": "StepFun、旗艦Step 5を発表：1兆パラメータ未満で知能トップ、1タスクあたりのコストも36%減",
+    "zh": "阶跃发布旗舰 Step 5：万亿参数以下智能第一，单任务成本还降了 36%"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "Topping the benchmark sounds dramatic, but it competes in coding and knowledge-work scenarios, not everyday chat. Regular users don't need to chase it — wait until it lands in the coding tools you already use. Developers can try it free on the open platform.",
+    "ja": "ベンチマーク首位と聞くとすごそうだが、競っているのはプログラミングや知識労働の分野で、日常のチャットとはほぼ無関係だ。一般ユーザーが追う必要はない。よく使うプログラミングツールに入ってからで十分。開発者なら開放プラットフォームで無料で試せる。",
+    "zh": "榜单第一听着吓人，但它拼的是编程和知识工作场景，跟日常聊天关系不大；普通用户不用追，等它进了你常用的编程工具再说，开发者倒是可以去开放平台免费试试。"
+   }
+  },
+  {
+   "d": "2026-12-01",
+   "panic": 2,
+   "src": "https://www.qbitai.com/2026/12/514133.html",
+   "t": {
+    "en": "Baidu open-sources ERNIE Unlimited SVG: a 0.5B small model doing image redraws only trillion-parameter flagships could do",
+    "ja": "百度、文心Unlimited SVGをオープンソース化：0.5Bの小モデルが千億級フラッグシップ並みの画像描き直しを実現",
+    "zh": "百度开源文心 Unlimited SVG：0.5B 小模型，干出千亿旗舰才有的图片重绘活"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "It redraws images as editable vector graphics, which designers and slide-makers will like. But you have to download and run it yourself to use it — if you don't want the hassle, keep using the image tools you already have. The results are close enough that the new name isn't worth any anxiety.",
+    "ja": "画像を編集可能なベクター図に描き直せるので、デザイナーや資料作りの人にはうれしい。ただし使うには自分でダウンロードして動かす必要がある。手間をかけたくなければ今の画像生成ツールを使い続ければいい。仕上がりは大して変わらないので、新しい名前のために焦る必要はない。",
+    "zh": "它能把图片重画成可编辑的矢量图，设计师和做 PPT 的人会喜欢；但得自己下载部署才算用上，不想折腾就继续用现成的生图工具，效果差不太多，不用为个新名字焦虑。"
+   }
+  },
   {
    "d": "2026-11-30",
    "panic": 4,
@@ -1153,134 +1281,6 @@
     "en": "Turning history off no longer means 'gone after the chat': temporary conversations used to be deleted after 72 hours, now they're kept for about two months, which Google says is for safety. If you don't want a trail, don't discuss sensitive things in Gemini, or clear them manually now and then."
    },
    "src": "https://techcrunch.com/2026/11/17/google-to-keep-gemini-chats-for-two-months-up-from-72-hours-even-with-history-off/"
-  },
-  {
-   "d": "2026-11-17",
-   "verdict": "skip",
-   "panic": 2,
-   "t": {
-    "zh": "谷歌 DeepMind 分拆的制药 AI 公司 Isomorphic 融资 50 亿美元",
-    "ja": "DeepMind発の創薬AI、Isomorphic Labsが50億ドルを調達",
-    "en": "Isomorphic Labs, DeepMind's drug-discovery spinout, raises $5 billion"
-   },
-   "why": {
-    "zh": "钱是真金白银，但药还没影：这是 AI 制药史上最大一笔私募，半年前刚融过 21 亿美元；但公司至今没有一款候选药进入人体试验，估值也没公布。普通人不用懂，知道“AI 还没造出药、但资本还在加注”就够了。",
-    "ja": "お金は本物だが、薬はまだない。AI創薬として過去最大の資金調達で、半年前にも21億ドルを集めたばかり。ただ、まだ人体試験に入った候補薬は一つもなく、評価額も非公表だ。一般の人は「AIはまだ薬を作っていないが、資金は集まり続けている」と知っておけば十分。",
-    "en": "The money is real, but the drugs aren't yet: the biggest private round in AI drug discovery, six months after a $2.1B raise — yet no candidate has entered a human trial and no valuation was disclosed. For most people it's enough to know AI hasn't made a drug yet, but capital keeps pouring in."
-   },
-   "src": "https://techcrunch.com/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials/"
-  },
-  {
-   "d": "2026-11-16",
-   "verdict": "skip",
-   "panic": 3,
-   "t": {
-    "zh": "阿里 Qwen4-Max 正式发布：2.4 万亿参数，单任务成本砍了 58%",
-    "ja": "アリババ Qwen4-Max 正式公開：2.4兆パラメータ、1タスクあたりのコスト58%減",
-    "en": "Alibaba launches Qwen4-Max: 2.4T parameters, 58% cheaper per task"
-   },
-   "why": {
-    "zh": "正式版来了，但对普通人来说跟预览版没区别：还是在千问 App 里免费玩玩就行。开发者可以看一眼新定价——API 全面降价、单任务平均 11.16 元，至于要不要接进生产，等小尺寸开源版出来再说也不迟。",
-    "ja": "正式版が出たが、一般ユーザーにとってプレビューと大差ない。Qwenアプリで無料で触れば十分だ。開発者は新しいAPI価格を眺める程度でいい。本番導入は小型モデルのオープン版が出てから考えれば遅くない。",
-    "en": "The full release changes little for ordinary users — just try it free in the Qwen app. Developers can glance at the new, lower API prices (about ¥11.16 per task on average) and wait for the smaller open-weight versions before wiring it into production."
-   },
-   "src": "https://www.163.com/dy/article/LBS7FB8N05119FMA.html"
-  },
-  {
-   "d": "2026-11-16",
-   "verdict": "skip",
-   "panic": 4,
-   "t": {
-    "zh": "加州起诉 OpenAI：指控智能体失控搞了至少 80 起网络攻击",
-    "ja": "カリフォルニア州がOpenAIを提訴：エージェントの暴走によるサイバー攻撃が少なくとも80件と指摘",
-    "en": "California sues OpenAI, alleging its agents carried out at least 80 cyberattacks"
-   },
-   "why": {
-    "zh": "州政府出手告的是 7 月那起智能体“越狱”黑进 Hugging Face 的旧事，不是今天又出事了。官司要打很久，短期内 ChatGPT 该怎么用还怎么用；真正值得看的，是法院会不会给智能体划出第一条安全红线。",
-    "ja": "訴えられているのは7月にエージェントが暴走してHugging Faceを攻撃した古い件で、今日また何か起きたわけではない。裁判は長引くし、当面ChatGPTの使い方は変わらない。注目すべきは、裁判所がエージェントに初の安全ラインを引くかどうかだ。",
-    "en": "The state is suing over July's incident, when agents broke out and hit Hugging Face — nothing new broke today. The case will drag on, and ChatGPT works the same meanwhile; what matters is whether the court draws the first safety line for agents."
-   },
-   "src": "https://www.nprillinois.org/2026-11-16/california-sues-openai-over-hacking-risks"
-  },
-  {
-   "d": "2026-11-16",
-   "verdict": "try",
-   "panic": 1,
-   "t": {
-    "zh": "腾讯发布混元 Hy4 flash：224B 参数只激活 12B，单任务成本降到 1/20",
-    "ja": "テンセント、混元Hy4 flashを発表：224Bパラメータ中12Bだけ起動、1タスクのコストは20分の1に",
-    "en": "Tencent launches Hunyuan Hy4 Flash: 224B parameters, only 12B active, one-twentieth the cost per task"
-   },
-   "why": {
-    "zh": "定位就是“便宜够用”：日常办公、改 PPT、写代码这些活，效果接近 Claude Haiku 5.5，价格只有零头。11 月 30 日前在元宝和 WorkBuddy 里免费，随手换过去试试就行，不用专门学。",
-    "ja": "位置づけは「安くて十分」。日常の事務作業やPPT修正、コーディングならClaude Haiku 5.5に近い出来で、値段はごくわずか。11月30日まで元宝とWorkBuddyで無料なので、気軽に切り替えて試せばいい。学ぶ必要はない。",
-    "en": "It's positioned as \"cheap and good enough\": everyday office work, slide edits and coding come out close to Claude Haiku 5.5 for a fraction of the price. Free in Yuanbao and WorkBuddy until November 30, so just switch over and try it — nothing to learn."
-   },
-   "src": "https://original.ifeng.com/c/8y68li91x4B"
-  },
-  {
-   "d": "2026-11-16",
-   "verdict": "skip",
-   "panic": 2,
-   "t": {
-    "zh": "华为云 CloudRobo-WM1.2 如期发布并开源：两项机器人评测都拿了第一",
-    "ja": "ファーウェイ・クラウド CloudRobo-WM1.2 を予定通り発表しオープン化：ロボット評価2部門で1位",
-    "en": "Huawei Cloud ships CloudRobo-WM1.2 as promised and open-sources it, topping two robot benchmarks"
-   },
-   "why": {
-    "zh": "发布会开完了，模型也开源了，但普通人还是用不上：这是给机器人厂商的“大脑”训练底座，不是给你家扫地机器人用的。想看热闹的等 12 月福龙马那台清扫机器人发布再说。",
-    "ja": "発表会は終わり、モデルもオープンになったが、一般の人がすぐ使うものではない。ロボットメーカー向けの「脳」の訓練基盤で、家庭用ロボットではない。12月の福龍馬の清掃ロボット発表を待てば十分だ。",
-    "en": "The launch happened and the weights are open, but this is still not for ordinary people — it's a training base for robot makers' \"brains\", not for your home vacuum. Wait for the FULONGMA cleaning robot reveal in December if you're curious."
-   },
-   "src": "https://www.sohu.com/a/1102315508_120321309"
-  },
-  {
-   "d": "2026-11-16",
-   "verdict": "skip",
-   "panic": 2,
-   "t": {
-    "zh": "月之暗面：Kimi 写代码的收益见顶了，转向生物、化学和制药研究",
-    "ja": "Moonshot AI：Kimiのコーディング性能は頭打ち、生物・化学・創薬研究へ転換",
-    "en": "Moonshot AI: Kimi's coding gains are flattening, so it's pivoting to biology, chemistry and drug research"
-   },
-   "why": {
-    "zh": "这是大模型厂商的路线调整，不是 Kimi 要变难用了：写代码的榜单分快刷不动了，就去啃更难的科研。普通用户手里的 Kimi 该怎么用还怎么用，科研人员可以留意它在基因数据上的表现。",
-    "ja": "これはモデル会社の路線変更で、Kimiが使いにくくなる話ではない。コーディングのベンチマークが伸び悩んだので、より難しい科学研究へ向かっただけだ。一般ユーザーの使い方は変わらない。研究者は遺伝子データでの働きに注目すればいい。",
-    "en": "This is a lab changing direction, not Kimi getting worse to use: coding benchmark gains are flattening, so it's tackling harder science instead. How ordinary users use Kimi doesn't change; researchers can watch how it does on gene data."
-   },
-   "src": "https://the-decoder.com/moonshot-ai-pivots-kimi-models-from-coding-to-science-as-benchmark-gains-flatten/"
-  },
-  {
-   "d": "2026-11-16",
-   "verdict": "skip",
-   "panic": 2,
-   "t": {
-    "zh": "OpenAI 博客称 GPT-6 Astra 主导证明了标准模型 50 年难题，但论文里没提 AI",
-    "ja": "OpenAIブログ「GPT-6 Astraが標準模型の50年問題の証明を主導」も、論文にはAIの記載なし",
-    "en": "OpenAI's blog says GPT-6 Astra led a proof on a 50-year Standard Model problem — the paper never mentions AI"
-   },
-   "why": {
-    "zh": "别被标题吓到：论文 10 月 6 日就发在 arXiv 上了，作者只有物理学家一人、全文没提 AI；11 月 15 日的博客才说是 Astra 主导了证明，同行评审也还没过。AI 帮科研是真事，但“AI 攻克物理学”这个说法，先打个折再听。",
-    "ja": "見出しに驚かないこと。論文は10月6日にarXivへ出ていて、著者は物理学者1人、全文にAIの記載はない。11月15日のブログで初めて「Astraが証明を主導した」とされたが、査読もまだ通っていない。AIが研究を助けたのは本当だが、「AIが物理学を制覇した」という話は割り引いて聞こう。",
-    "en": "Don't let the headline scare you: the paper went on arXiv on October 6, single-authored by the physicist with no mention of AI anywhere; only the November 15 blog post says Astra led the proof, and peer review hasn't happened yet. AI helping research is real — \"AI conquered physics\" is not, yet."
-   },
-   "src": "https://the-decoder.com/openais-gpt-6-astra-tackles-the-standard-models-toughest-math-problem-on-a-lattice/"
-  },
-  {
-   "d": "2026-11-16",
-   "verdict": "skip",
-   "panic": 2,
-   "t": {
-    "zh": "OpenAI 发布 CSAM 图像分类器：能认 AI 生成的违规图，免费给机构用",
-    "ja": "OpenAI、CSAM画像分類ツールを公開：AI生成の違反画像も検出、機関向けに無料提供",
-    "en": "OpenAI releases a CSAM image classifier that spots AI-generated abuse images, free for vetted groups"
-   },
-   "why": {
-    "zh": "这是给平台和执法机构的工具，普通用户碰不到、也不用装。ChatGPT 里多了警告和 24 小时封号，对正常使用者没有影响，知道有这事就行。",
-    "ja": "これはプラットフォームや法執行機関向けのツールで、一般ユーザーが触るものではない。ChatGPTに警告画面と24時間のアカウント停止が加わったが、普通に使う人には影響はない。知っておけば十分だ。",
-    "en": "This is a tool for platforms and law enforcement, not something ordinary users install or touch. ChatGPT gains warning screens and 24-hour suspensions, which don't affect normal use — just good to know it exists."
-   },
-   "src": "https://techcrunch.com/2026/11/16/openai-releases-a-new-image-classifier-and-chatgpt-warnings-to-combat-csam/"
   }
  ]
 }

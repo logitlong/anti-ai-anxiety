@@ -7338,7 +7338,22 @@
     "ja": "42州の司法長官がCharacter.aiの2100万人分の私的チャット記録の競売阻止へ",
     "en": "42 state attorneys general move to block Character.ai's auction of 21 million users' private chats"
    },
-   "src": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
+   "src": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+   "f": {
+    "zh": "怕 2100 万用户（包括 210 万青少年）的私密聊天记录被拍卖，买家还不用遵守原来的隐私政策",
+    "ja": "2100万人分（うち青少年210万人）の私的なチャット記録が競売にかけられ、買い手は元のプライバシーポリシーを守らなくてよいと恐れられた",
+    "en": "People feared the private chats of 21 million users, including 2.1 million teens, would be auctioned off, with the buyer free to ignore the original privacy policy"
+   },
+   "o": {
+    "zh": "反对没能叫停拍卖：12 月 1 日披露唯一公开出价方是 11 月 30 日才注册的匿名公司，报价 1000 万美元，拍卖照常推进",
+    "ja": "反対は競売を止められなかった。12月1日に判明した唯一の公開入札者は11月30日に設立されたばかりの匿名会社で、入札額は1000万ドル。競売は予定通り進んでいる",
+    "en": "The objection did not stop the auction: on December 1 the only disclosed bidder turned out to be an anonymous company incorporated on November 30, offering $10 million, and the sale is moving ahead"
+   },
+   "life": {
+    "zh": "约 1 周",
+    "ja": "約1週間",
+    "en": "~1 week"
+   }
   },
   {
    "d": "2026-11-28",
@@ -7388,6 +7403,34 @@
     "en": "November 30 shutdown day: Sonnet 4.5 retires, OpenAI closes Agent Builder"
    },
    "src": "http://toolnavs.com/article/3856-nov-30-ai-shutdown-day-sonnet-45-retires-agent-builder-closes-five-models-delist",
+   "ind": "code",
+   "f": {
+    "zh": "怕常用模型和工具说没就没，手头项目一夜之间跑不起来",
+    "ja": "使い慣れたモデルやツールが突然使えなくなり、手元のプロジェクトが動かなくなるのではと恐れられた",
+    "en": "People feared the models and tools they relied on would vanish overnight and their projects would stop working"
+   },
+   "o": {
+    "zh": "两样都如期下线了：Sonnet 4.5 调用开始返回 404，Agent Builder 也关了；替代品 Sonnet 5.5 和 Agents SDK 早已就位，迁过去就能继续用",
+    "ja": "どちらも予定通り終了した。Sonnet 4.5への呼び出しは404を返すようになり、Agent Builderも閉鎖。代替のSonnet 5.5とAgents SDKはすでに用意されており、移行すればそのまま使える",
+    "en": "Both shut down on schedule: calls to Sonnet 4.5 now return 404 and Agent Builder is closed; replacements Sonnet 5.5 and the Agents SDK were already in place, so migrating keeps things working"
+   },
+   "life": {
+    "zh": "约 1 天",
+    "ja": "約1日",
+    "en": "~1 day"
+   }
+  },
+  {
+   "d": "2026-12-01",
+   "r": "us",
+   "c": "shutdown",
+   "p": 3,
+   "t": {
+    "zh": "12 月 1 日退役日：谷歌 Gemini 2.5 与 OpenAI 旧版生图模型下线",
+    "ja": "12月1日は引退の日：GoogleのGemini 2.5とOpenAIの旧画像モデルが終了",
+    "en": "December 1 retirement day: Google's Gemini 2.5 and OpenAI's older image models go offline"
+   },
+   "src": "https://ai.gotry.io/news",
    "ind": "code"
   }
  ]
