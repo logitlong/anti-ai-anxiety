@@ -7431,7 +7431,34 @@
     "en": "December 1 retirement day: Google's Gemini 2.5 and OpenAI's older image models go offline"
    },
    "src": "https://ai.gotry.io/news",
-   "ind": "code"
+   "ind": "code",
+   "f": {
+    "zh": "担心常用模型说没就没，代码里写死的老模型名一夜失效，迁移手忙脚乱",
+    "ja": "使い慣れたモデルが突然使えなくなり、コードに直書きした旧モデル名が一夜で無効になって移行に追われるのではと心配された",
+    "en": "People worried their go-to models would vanish overnight, hard-coded model names in their code would break, and migration would be a scramble"
+   },
+   "o": {
+    "zh": "都按原定计划走了：Gemini 2.5 的调用自动转接到新模型，OpenAI 三款旧生图模型如期停用，替代品早已就位",
+    "ja": "すべて予定通りに進んだ。Gemini 2.5への呼び出しは新モデルへ自動転送され、OpenAIの旧画像モデル3種も予定通り終了し、代替品はすでに用意されていた",
+    "en": "Everything went as scheduled: Gemini 2.5 calls were automatically rerouted to newer models, and OpenAI's three older image models shut down on time, with replacements already in place"
+   },
+   "life": {
+    "zh": "约 1 天",
+    "ja": "約1日",
+    "en": "~1 day"
+   }
+  },
+  {
+   "d": "2026-12-02",
+   "r": "us",
+   "c": "policy",
+   "p": 4,
+   "t": {
+    "zh": "桑德斯宣称 AI 是“国家紧急状态”，要求暂停先进 AI、永久禁令超级智能",
+    "ja": "サンダース議員がAIを「国家非常事態」と宣言、先端AIの一時停止と超知能の永久禁止を要求",
+    "en": "Sanders declares AI a \"national emergency,\" demands a pause on advanced AI and a ban on superintelligence"
+   },
+   "src": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
   }
  ]
 }
