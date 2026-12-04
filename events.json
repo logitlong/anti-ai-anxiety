@@ -7459,6 +7459,18 @@
     "en": "Sanders declares AI a \"national emergency,\" demands a pause on advanced AI and a ban on superintelligence"
    },
    "src": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+  },
+  {
+   "d": "2026-12-03",
+   "r": "us",
+   "c": "policy",
+   "p": 4,
+   "t": {
+    "en": "NSA warns AI discoveries threaten current encryption; eight tech giants jointly urge the post-quantum switch",
+    "ja": "NSAが警告：AIの新発見が今の暗号を脅かす、8大企業が連名でポスト量子暗号への移行を促す",
+    "zh": "NSA 警告 AI 新发现威胁现有加密，八大巨头联名催换后量子加密"
+   },
+   "src": "https://asia.nikkei.com/business/technology/artificial-intelligence/us-security-agency-big-tech-sound-alarm-over-ai-threat-to-encryption"
   }
  ]
 }

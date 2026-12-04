@@ -1,7 +1,135 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "mode": "manual",
  "items": [
+  {
+   "d": "2026-12-03",
+   "panic": 4,
+   "src": "https://asia.nikkei.com/business/technology/artificial-intelligence/us-security-agency-big-tech-sound-alarm-over-ai-threat-to-encryption",
+   "t": {
+    "en": "NSA sounds the alarm: AI discoveries threaten current encryption, eight tech giants jointly push the post-quantum switch",
+    "ja": "NSAが警報：AIの新発見が今の暗号を脅かす、8大企業が連名でポスト量子暗号への移行を促す",
+    "zh": "NSA 拉响警报：AI 新发现威胁现有加密，八大巨头联名催换后量子加密"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "The official line is that there is \"no immediate, widespread threat\" — this is a call to change the locks, not proof the locks are already picked, and the rumored \"AI has cracked some encryption\" still has no hard evidence. Ordinary users don't need to change passwords or delete apps; swapping encryption is a multi-year project for governments and big tech, and when your turn comes it will just be a system update.",
+    "ja": "公式見解は「直ちに広範な脅威があるわけではない」——鍵が壊されたという話ではなく、鍵を交換しようという呼びかけで、「AIが暗号を破った」という噂にも確証はまだない。普通の人はパスワードを変える必要もアプリを消す必要もない。暗号の切り替えは政府と大手の数年がかりの工事で、自分の番が来たときはただのシステム更新だ。",
+    "zh": "官方原话是「没有直接、广泛的威胁」——这次是催着换锁，不是说锁已经被撬开了；传言里「AI 已经攻破某加密」至今也没有实锤。普通人不用换密码、不用删 App，换加密是政府和大厂未来几年的工程，轮到你时就是一次系统更新。"
+   }
+  },
+  {
+   "d": "2026-12-03",
+   "panic": 2,
+   "src": "https://www.aiaffairs.com/technology/minimax-m4-model-chinese-chips/",
+   "t": {
+    "en": "MiniMax launches 3-trillion-parameter flagship M4, built for Chinese chips, open weights coming in weeks",
+    "ja": "MiniMax、3兆パラメータの旗艦M4を発表：中国製チップ向け、数週間後にオープンソース化へ",
+    "zh": "MiniMax 发布 3 万亿参数旗舰 M4：专为国产芯片打造，几周后开源"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "2.74 trillion parameters, a 1-million-token context and $0.80 per million input tokens look strong on paper, but the weights aren't open yet and the benchmarks haven't been independently verified. Ordinary users should wait for the open release and let developers try it first — no need to switch models now.",
+    "ja": "2.74兆パラメータ、100万トークンのコンテキスト、入力100万トークンあたり0.80ドルと数字は強いが、重みはまだ公開されておらず、ベンチマークも独立検証されていない。普通の人はオープン化を待って、開発者に先に試してもらえばいい。今すぐ乗り換える必要はない。",
+    "zh": "参数 2.74 万亿、上下文 100 万、输入 0.8 美元/百万 token，纸面很能打，但权重还没开源、跑分也没独立验证。普通人等它开源了再看，让开发者先去试，不用现在就换模型。"
+   }
+  },
+  {
+   "d": "2026-12-03",
+   "panic": 2,
+   "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "t": {
+    "en": "Google's Gemini 4 Live is here: replies in 0.39 seconds, live translation across 70+ languages",
+    "ja": "Google、Gemini 4 Liveを発表：0.39秒で返答、70以上の言語で同時通訳も",
+    "zh": "谷歌 Gemini 4 Live 来了：开口 0.39 秒就能回话，还能 70 多种语言同声传译"
+   },
+   "verdict": "try",
+   "why": {
+    "en": "It's already in the Gemini app, the Translate app and Meet — just open it and talk, nothing to learn. Voice chats just got faster; it won't create new work for you. If you practice speaking a foreign language or sit in cross-border meetings, give it a try.",
+    "ja": "Geminiアプリ、翻訳アプリ、Meetにすでに入っていて、開いて話すだけ、覚えることは何もない。音声チャットが速くなっただけで、新しい仕事が増えるわけではない。外国語の会話練習や越境会議がある人は、試してみていい。",
+    "zh": "已经进了 Gemini App、翻译 App 和 Meet，打开就能用，不用学。实时语音只是更快了，不会因此多出什么新工作——想练口语、开跨国会的人可以直接试。"
+   }
+  },
+  {
+   "d": "2026-12-03",
+   "panic": 2,
+   "src": "https://www.channelnewsasia.com/business/openai-reverses-plan-cut-spacex-owned-grok-build-access-its-models-6600696",
+   "t": {
+    "en": "OpenAI and SpaceX make up: GPT-6 stays in Grok Build, ending the cutoff standoff",
+    "ja": "OpenAIとSpaceXが和解：GPT-6はGrok Buildに残留、供給停止騒動は収束",
+    "zh": "OpenAI 和 SpaceX 和好了：GPT-6 继续留在 Grok Build，断供风波收场"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "OpenAI threatened to cut off supply in August and has now signed a new deal instead, so developers don't need to switch editors. One catch: GPT-6 counts as a third-party model inside Grok Build, billed separately at API list price and missing from the two cheapest plans — check the bill before you use it.",
+    "ja": "8月に供給停止を予告したOpenAIが一転して新契約を結び、開発者はエディタを乗り換える必要がなくなった。ただ注意点がひとつ：Grok Build内ではGPT-6はサードパーティ製モデル扱いで、API定価で別課金され、最安の2プランでは使えない。使う前に料金を確認しよう。",
+    "zh": "8 月要断供、12 月又续上了，程序员不用换编辑器。但注意一点：GPT-6 在 Grok Build 里算第三方模型，按 API 原价另计费，最便宜的两档套餐还用不上——用之前先看一眼账单。"
+   }
+  },
+  {
+   "d": "2026-12-03",
+   "panic": 2,
+   "src": "https://www.aljazeera.com/news/2026/12/2/us-parents-sue-google-demanding-removal-of-gemini-ai-from-schools",
+   "t": {
+    "en": "Parents in eight states sue Google, demanding Gemini be pulled from school products",
+    "ja": "8州の保護者がGoogleを提訴：Geminiを学校向け製品から外すよう要求",
+    "zh": "八州家长联手告谷歌：要求把 Gemini 从学校产品里撤出去"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "The suit asks for no money — just a court order to remove Gemini or switch it off by default. But this is only a filing: Google hasn't responded and no judge has ruled, so nothing changes at school in the short term. Parents who care can start by asking their school's admin what the current settings are.",
+    "ja": "賠償金は求めず、Geminiの削除かデフォルト無効化の命令を求める訴え。ただしこれは提訴にすぎず、Googleはまだ反論しておらず、裁判所の判断も出ていない。学校での利用は当面変わらない。気になる保護者は、まず学校の管理者に今の設定を確認するのがいい。",
+    "zh": "官司不索赔，只要法院下令撤掉或默认关闭——但这只是起诉，谷歌还没回应，法官也没判，学校里的 Gemini 短期内不会变。真在意的家长，先问问学校管理员现在的开关状态就行。"
+   }
+  },
+  {
+   "d": "2026-12-03",
+   "panic": 2,
+   "src": "https://www.qbitai.com/2026/12/514531.html",
+   "t": {
+    "en": "Students train a 266B-parameter model from scratch: Shanghai's Nex N3 launches, open source coming",
+    "ja": "学生たちがゼロから2660億パラメータのモデルを訓練：上海のNex N3発表、まもなく公開へ",
+    "zh": "一群学生从零训出 2660 亿参数大模型：上海创智学院 Nex N3 发布，马上开源"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "15.8 trillion training tokens and a 1-million-token context, trained from scratch by a student team — an inspiring story, but the weights and the fine-tuned version aren't out yet and the performance still needs verifying. Ordinary users don't need to chase it; wait for the open release and let developers try it first.",
+    "ja": "15.8兆トークンで訓練、100万トークンのコンテキスト、学生チームがゼロから育てた基盤モデル——いい話だが、重みも後訓練版もまだ出ておらず、性能も検証待ち。普通の人は追わなくていい。公開されたら開発者に先に試してもらおう。",
+    "zh": "15.8 万亿 token、100 万上下文，学生队从零训出千亿级基模，听着很燃；但权重和后训练版都还没放出来，性能也待验证。普通人不用追，等开源了让开发者先去试。"
+   }
+  },
+  {
+   "d": "2026-12-03",
+   "panic": 2,
+   "src": "https://feng.ifeng.com/c/8yYuoQsshdU",
+   "t": {
+    "en": "Tencent open-sources embodied AI Apexio-1.0: robots that decide for themselves when to think",
+    "ja": "テンセント、具身知能Apexio-1.0をオープンソース化：ロボットが自分で考えるタイミングを決める",
+    "zh": "腾讯开源具身智能 Apexio-1.0：让机器人自己决定什么时候该动脑子"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "A layered design lets the robot handle routine work with fast reflexes and wake the big model only at key moments: 95% long-task success and 74% lower thinking cost. But this is a road paved for robotics developers, not for home use — no robot that does your housework is coming to your living room yet.",
+    "ja": "階層型の設計で、普段は素早い反射で作業し、肝心な場面だけ大きなモデルを呼び出す。長めのタスクの成功率95%、思考コスト74%減。ただ、これはロボット開発者のための土台作りで、家庭用ではない。家事をしてくれるロボットが家に来るのはまだ先の話。",
+    "zh": "分层架构让机器人平时靠快反应干活、关键时刻再唤醒大模型，长任务成功率 95%、认知成本降 74%——但这是给机器人开发者铺的路，不是给家用的。家里暂时还不会多一台会做家务的机器人。"
+   }
+  },
+  {
+   "d": "2026-12-03",
+   "panic": 3,
+   "src": "https://interestingengineering.com/culture/claude-counterexample-hilbert-space-invariant-subspace-problem",
+   "t": {
+    "en": "Claude claims another math breakthrough: a counterexample to the invariant subspace problem, with 3,700 lines of Lean proof",
+    "ja": "Claudeがまた数学の難問攻略を主張：不変部分空間問題の反例、Lean証明3700行付き",
+    "zh": "Claude 又宣称攻克数学难题：不变量子空间问题反例，带 3700 行 Lean 证明"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "The paper and code are public and Anthropic researchers say they read it, but no outside mathematician has checked it yet — and two 2023 preprints reached the opposite conclusion. Don't rewrite the textbooks just yet; wait until the mathematicians argue it out. Either way, nothing in ordinary life changes by a hair.",
+    "ja": "論文とコードは公開され、Anthropicの研究者も読んだというが、外部の数学者による検証はまだない。しかも2023年の論文2本は逆の結論を出している。教科書を書き換えるのはまだ早い。数学者たちの議論の行方を待てばいい。どちらに転んでも、普通の人の生活は何も変わらない。",
+    "zh": "论文和代码都公开了，Anthropic 研究员也说读过，但同行还没复核，而且 2023 年还有两篇论文得出相反结论。先别急着改教科书——等数学家吵出结果再说，普通人的生活一根毛都不会少。"
+   }
+  },
   {
    "d": "2026-12-02",
    "panic": 4,
@@ -1153,134 +1281,6 @@
     "en": "Another 'runs on your own laptop' model, but for most people installing weights, setting up the environment and waiting for slow local inference is far more hassle than just opening ChatGPT or Claude. Enjoy the open-source celebration from the sidelines — no need to install anything."
    },
    "src": "https://thinkingmachines.ai/news/inkling-2-mini/"
-  },
-  {
-   "d": "2026-11-20",
-   "verdict": "skip",
-   "panic": 2,
-   "t": {
-    "zh": "OpenAI 亮出反「偷模型」防线：GPT-6.2 推理被偷的成功率从 54% 降到 0.2%",
-    "ja": "OpenAIが「モデル窃取」対策を公開：GPT-6.2の推論抽出成功率が54%から0.2%に低下",
-    "en": "OpenAI unveils anti-distillation defenses: success rate of stealing GPT-6.2's reasoning drops from 54% to 0.2%"
-   },
-   "why": {
-    "zh": "这是大厂之间「你偷我模型、我堵你后门」的攻防战，普通用户完全不用管：你的账号不会因此变贵、功能也不会少一个。知道有这回事就行，接着用就是了。",
-    "ja": "これは大手同士の「モデルを盗む・防ぐ」攻防戦であって、普通のユーザーには関係ない。アカウントが値上がりするわけでも、機能が減るわけでもない。そういう動きがあると知っておくだけで十分。",
-    "en": "This is the big labs' cat-and-mouse game over stealing each other's models — it changes nothing for ordinary users. Your account won't get pricier and no feature disappears. Just knowing it happened is enough."
-   },
-   "src": "https://the-decoder.com/openai-makes-it-much-harder-for-attackers-to-extract-how-its-latest-ai-models-think/"
-  },
-  {
-   "d": "2026-11-19",
-   "verdict": "skip",
-   "panic": 3,
-   "t": {
-    "zh": "Anthropic 上市首日：开盘冲到 111.50 美元，收盘 97.17 美元、较发行价涨 17%",
-    "ja": "Anthropic上場初日：111.50ドルで寄り付き、97.17ドルで引け、公開価格比17%高",
-    "en": "Anthropic's first trading day: opened at $111.50, closed at $97.17, up 17% on its $83 IPO price"
-   },
-   "why": {
-    "zh": "史上最大 IPO 平安落地，首日没破发也没疯涨。想买 AI 股的人不用追开盘价，等它走稳了、看看财报再说也不迟；不买股票的人，这事和你一点关系也没有。",
-    "ja": "史上最大のIPOは無事成立し、初日に公募価格割れも暴騰もしなかった。AI株を買いたい人も寄り付きを追う必要はない。落ち着いてから決算を見て考えれば十分。株を買わない人にはそもそも関係のない話。",
-    "en": "The largest IPO ever landed without breaking below its offer price or going wild on day one. If you want AI stocks, there is no need to chase the opening print — wait for it to settle and read the earnings first. If you don't buy stocks, this has nothing to do with you."
-   },
-   "src": "https://invezz.com/news/2026/11/19/anthropic-stock-first-day-close-2026-11-19/"
-  },
-  {
-   "d": "2026-11-19",
-   "verdict": "skip",
-   "panic": 3,
-   "t": {
-    "zh": "美国芯片新规今天生效：堵上远程用芯漏洞，英伟达已停供中国 H200",
-    "ja": "米国の半導体新規制が施行：リモート利用の抜け穴を塞ぎ、NVIDIAは中国へのH200供給を停止",
-    "en": "US chip rule takes effect today, closing the remote-access loophole; Nvidia has already halted H200 shipments to China"
-   },
-   "why": {
-    "zh": "管的是芯片流向，不是你手里的电脑和手机；中国大模型早就转向国产芯片适配，这出拉锯还会再演几轮，普通人看个热闹就行。",
-    "ja": "規制の対象は半導体の流れであって、あなたのパソコンやスマホではない。中国の大規模モデルはすでに国産チップへの対応を進めており、この綱引きはまだ何ラウンドも続く。普通の人は眺めているだけで十分。",
-    "en": "This regulates where chips flow, not the computer or phone in your hands. Chinese model makers have long been adapting to domestic chips, and this tug-of-war has several rounds left. For most people, watching from the sidelines is enough."
-   },
-   "src": "https://www.techi.com/us-chip-export-rule-takes-effect-nvidia-halts-h200-china-sales/"
-  },
-  {
-   "d": "2026-11-18",
-   "verdict": "skip",
-   "panic": 3,
-   "t": {
-    "zh": "加州新报告：州政府应有权紧急关停危险模型，还能给 AI 自我改进踩刹车",
-    "ja": "カリフォルニア州の新報告：危険なモデルを緊急停止できる権限と、AIの自己改善への上限を提言",
-    "en": "California report: the state should be able to order emergency shutdowns of dangerous models and cap AI self-improvement"
-   },
-   "why": {
-    "zh": "这只是建议，还不是法律，州议会 12 月才回来讨论；真要落地也是管大厂的，和你用的聊天机器人没关系，不用担心哪天突然被拔网线。",
-    "ja": "これは提言であって、まだ法律ではない。州議会が戻ってくるのは12月。仮に成立しても対象は大手ラボで、あなたが使うチャットボットとは関係ない。ある日突然止められる心配はいらない。",
-    "en": "These are recommendations, not law — the legislature only returns in December to debate them. Even if enacted, they would govern the big labs, not the chatbot you use. No need to worry about being unplugged one day."
-   },
-   "src": "https://www.unite.ai/newsom-proposes-mandatory-frontier-ai-oversight-and-shutdown-powers/"
-  },
-  {
-   "d": "2026-11-18",
-   "verdict": "skip",
-   "panic": 3,
-   "t": {
-    "zh": "OpenAI 自曝：自家智能体已能独立干完 46% 的中时长研究活，3 月才 23%",
-    "ja": "OpenAIが自白：自社エージェントが2〜4時間の研究タスクの46%を独力で完了、3月は23%だった",
-    "en": "OpenAI: its own coding agents now finish 46% of two-to-four-hour research tasks alone, up from 23% in March"
-   },
-   "why": {
-    "zh": "数字看着吓人，但 OpenAI 自己都承认：挑活儿变精了也有功劳，写推理服务代码这类硬活成功率才 25%。AI 越来越能干活，不等于你的活明天就没了，先学会把它当同事使。",
-    "ja": "数字だけ見ると怖いが、OpenAI自身も認めている。任せる仕事の選び方がうまくなった分もあり、推論サービスのコード書きのような難しい仕事の成功率は25%どまり。AIが仕事をこなせるようになったからといって、あなたの仕事が明日なくなるわけではない。まずは同僚として使う練習から。",
-    "en": "The numbers look scary, but OpenAI itself admits part of the rise comes from researchers getting better at picking delegable tasks — success on hard jobs like writing inference-serving code is only 25%. AI getting better at work doesn't mean your job vanishes tomorrow; learn to use it as a colleague first."
-   },
-   "src": "https://openai.com/index/research-acceleration-jagged-frontier/"
-  },
-  {
-   "d": "2026-11-19",
-   "verdict": "skip",
-   "panic": 2,
-   "t": {
-    "zh": "GPT-6.2 上线两天就挨骂：早期测试者嫌它自主性过头、不好用",
-    "ja": "GPT-6.2は公開2日で酷評：初期テスターが自律性の過剰さと使いにくさを指摘",
-    "en": "GPT-6.2 gets panned by early testers two days after launch: too autonomous, hard to use"
-   },
-   "why": {
-    "zh": "新模型翻车是常态，上一代刚出时也被骂过一轮；你又不是必须第一天就换模型，等它修几轮再试也不迟，旧模型又没跑。",
-    "ja": "新モデルの出だしのつまずきは日常茶飯事で、前世代も公開直後は同じように叩かれた。初日に乗り換える必要はない。何度か修正されてから試せば十分で、旧モデルが消えるわけでもない。",
-    "en": "A rocky launch is normal for a new model — the previous generation got the same treatment on day one. You don't have to switch on the first day; try it again after a few rounds of fixes. The old model isn't going anywhere."
-   },
-   "src": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-thursday-november-19-2026/"
-  },
-  {
-   "d": "2026-11-18",
-   "verdict": "skip",
-   "panic": 3,
-   "t": {
-    "zh": "Anthropic 上市定价 83 美元：超出发行区间，史上最大 IPO",
-    "ja": "AnthropicのIPO価格は83ドルに決定：想定レンジを上回り、史上最大規模の上場へ",
-    "en": "Anthropic prices IPO at $83, above its range — the largest IPO on record"
-   },
-   "why": {
-    "zh": "定价 83 美元、募资约 813 亿美元，11 月 19 日以 ANT 在纳斯达克挂牌，确实是 AI 史上最大上市。但发行价高不等于开盘就涨——SpaceX 上市后也一度跌破开盘价。普通人看看热闹就行，不用急着追高。",
-    "ja": "価格は83ドル、調達額は約813億ドルで、11月19日にティッカーANTでナスダックに上場。AI史上最大の上場なのは確かだ。ただし初値が高いからといって上がり続けるとは限らない。SpaceXも上場後に初値を割ったことがある。普通の人は見物だけで十分で、慌てて買う必要はない。",
-    "en": "Priced at $83, raising about $81.3B, trading Nov 19 on Nasdaq as ANT — the largest IPO ever for an AI company. But a high offer price doesn't mean it only goes up: SpaceX also fell below its opening price after listing. For everyone else, just watch; no need to chase."
-   },
-   "src": "https://www.reuters.com/legal/transactional/anthropic-prices-blockbuster-ipo-83-share-source-says-2026-11-18/"
-  },
-  {
-   "d": "2026-11-18",
-   "verdict": "skip",
-   "panic": 2,
-   "t": {
-    "zh": "谷歌 Gemini 4 Neon 来了：一个月内第四款 Gemini 4，跑分第三、价格却更贵",
-    "ja": "Google、Gemini 4 Neonを発表：1か月で4つ目のGemini 4、ベンチマーク3位でも価格は高め",
-    "en": "Google ships Gemini 4 Neon: the fourth Gemini 4 in a month, ranked #3 but pricier"
-   },
-   "why": {
-    "zh": "Neon 号称前沿水平、跑分排第三，上下文 100 万 token，输入 3 美元、输出 15 美元每百万 token——比 Hydrogen 贵一倍。一个月连发四款，名字都快记不住了：普通用户在 Gemini App 里等 Pro 版推送就行，不用追着每个型号跑。",
-    "ja": "Neonはフロンティア級とうたい、ベンチマークで3位、コンテキスト100万トークン、100万トークンあたり入力3ドル・出力15ドルとHydrogenの2倍の価格。1か月で4モデルも出て名前を覚えきれない。普通のユーザーはGeminiアプリのPro版に届くのを待てば十分で、モデルごとに追いかける必要はない。",
-    "en": "Neon claims frontier-level smarts, ranks #3 on the benchmark, with a 1M-token window at $3/$15 per million tokens — twice Hydrogen's price. Four models in one month is impossible to keep up with: regular users can just wait for it to land in the Gemini app's Pro tier instead of chasing every release."
-   },
-   "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
   }
  ]
 }
