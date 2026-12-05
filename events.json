@@ -7471,6 +7471,18 @@
     "zh": "NSA 警告 AI 新发现威胁现有加密，八大巨头联名催换后量子加密"
    },
    "src": "https://asia.nikkei.com/business/technology/artificial-intelligence/us-security-agency-big-tech-sound-alarm-over-ai-threat-to-encryption"
+  },
+  {
+   "d": "2026-12-04",
+   "r": "us",
+   "c": "people",
+   "p": 3,
+   "t": {
+    "en": "Scale AI cuts dozens from its frontier data team as labeling work shifts to custom enterprise AI",
+    "ja": "Scale AI、フロンティアデータ部門で数十人削減：大モデルの注釈業務から企業向けへ",
+    "zh": "Scale AI 前沿数据团队裁员数十人：给大模型打工的标注业务转向企业定制"
+   },
+   "src": "https://cryptobriefing.com/scale-ai-layoffs-frontier-data-custom-ai/"
   }
  ]
 }
