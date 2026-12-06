@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "mode": "manual",
  "items": [
+  {
+   "d": "2026-12-05",
+   "panic": 3,
+   "src": "https://dailyai.com/2026/12/anthropic-investor-jaan-tallinn-calls-for-a-pause-on-ai-training/",
+   "t": {
+    "en": "Anthropic's big backer Tallinn warns: fail to keep AI under control and humanity could face extinction within years",
+    "ja": "Anthropicの大口出資者タリン氏が警告：AIを制御できなければ数年で人類滅亡も",
+    "zh": "Anthropic 大金主塔林警告：管不住 AI，几年内人类可能灭绝"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "The extinction warning comes from a man who invested in Anthropic himself — scary words, but a concrete ask: pause training new models and write global rules, not unplug tonight. Keep using AI; the thing to watch is whether governments actually legislate.",
+    "ja": "「滅亡」を口にしたのはAnthropicに出資した本人。求めているのは今夜の断線ではなく、新モデルの訓練停止と世界共通のルールだ。普通の人はAIを使い続け、政府が本当に立法するかどうかを見ていればいい。",
+    "zh": "喊灭绝的是自己投了 Anthropic 的人，话吓人、要求却很具体：暂停训练新模型、立全球规矩，不是让你今晚就断网。普通人不用跟着末日倒计时，该用 AI 用 AI，真正要盯的是各国到底会不会立法。"
+   }
+  },
+  {
+   "d": "2026-12-05",
+   "panic": 3,
+   "src": "https://www.nature.com/articles/d41586-026-03994-0",
+   "t": {
+    "en": "OpenAI claims its AI disproved the smooth 4D Poincaré conjecture — a century-old problem mathematicians haven't checked yet",
+    "ja": "OpenAIがAIによる4次元ポアンカレ予想の反証を主張：百年の難問、数学者の検証はこれから",
+    "zh": "OpenAI 宣称 AI 证否了四维庞加莱猜想：百年难题，数学家还没验算完"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "A 177-page paper with a Lean formalization sounds like math history — but no outside topologist has publicly endorsed it yet, and OpenAI itself calls these unpolished drafts. Let mathematicians argue for a few months; the headline is not your homework.",
+    "ja": "177ページの論文にLean形式化証明まで付いているが、外部の位相幾何学者はまだ誰も公に裏書きしておらず、OpenAI自身も未完成の草稿だという。結論は数学者たちが数か月議論してから。普通の人は見出しに驚かなくていい。",
+    "zh": "论文 177 页、还附了 Lean 形式化证明，听着像数学史大事件，但到现在没有一位圈外拓扑学家公开背书，OpenAI 自己也说这只是未打磨的研究草稿。结论等数学家吵几个月再说，普通人现在唯一要做的就是别被标题吓到。"
+   }
+  },
+  {
+   "d": "2026-12-05",
+   "panic": 2,
+   "src": "https://www.qbitai.com/2026/12/514932.html",
+   "t": {
+    "en": "Gitee's parent raises Series D, over ¥2.5B raised in total, aiming to be China's first 'open-source AI stock'",
+    "ja": "Giteeの運営会社がシリーズD調達完了、累計25億元超で「オープンソースAI第一銘柄」へ",
+    "zh": "开源中国（Gitee）完成 D 轮融资，累计超 25 亿，要冲刺「开源 AI 第一股」"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "A code-hosting platform reaching Series D and eyeing an A-share listing shows open source is a real business in China now. It changes nothing for ordinary coders: keep using Gitee as before — an IPO won't make your code run faster.",
+    "ja": "コードホスティング企業がシリーズDまで来て上場を目指すのは、オープンソースが中国で本当に商売になっている証拠。だが普通の人が書くコードには関係ない。Giteeはこれまで通り使えばよく、上場が成功してもコードが速くなるわけではない。",
+    "zh": "一家代码托管平台融到 D 轮、准备冲 A 股，说明开源生意在中国真的能赚钱了，但跟普通人写代码没关系：Gitee 该用用，上市成功了也不会让你的代码跑得更快。"
+   }
+  },
   {
    "d": "2026-12-04",
    "panic": 3,
@@ -1233,54 +1281,6 @@
     "en": "The hardest open problem in mathematics in 167 years: the Lean community verified 17 million lines of proof code on Saturday and says it checks out. But that is machine verification only — the Clay Institute has not formally accepted it, and a separate all-human proof appeared the same day. Mathematicians are not about to lose their jobs, and ordinary readers need not panic — just watch and let the field digest it."
    },
    "src": "https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/"
-  },
-  {
-   "d": "2026-11-21",
-   "verdict": "skip",
-   "panic": 3,
-   "t": {
-    "zh": "Signal 在手机上禁截图：系统级 AI Agent 会偷看加密聊天，隐私防线告急",
-    "ja": "Signalがスマホでスクショを制限：OSのAIエージェントが暗号化チャットをのぞき見る",
-    "en": "Signal blocks screenshots on phones: OS-level AI agents can peek at encrypted chats"
-   },
-   "why": {
-    "zh": "Signal 总裁的话说得很重：Windows、安卓、iOS 现在都让 AI Agent 直接扫屏幕，你的加密聊天一上屏就可能被系统级 Agent 抓走存走，加密本身没破、防线却被绕过去了。Signal 只能先禁截图自保，还承认这招不彻底。普通人不用换应用，但要知道：手机上「已加密」不等于「没人能看」，截图和录屏权限别乱给。",
-    "ja": "Signalの社長は重い言葉を使った。WindowsもAndroidもiOSも、AIエージェントが画面を直接読み取るようになり、暗号化されたチャットも画面に出た瞬間に取り込まれかねない。暗号自体は破られていないのに、守りが迂回される。Signalはスクショ制限で自衛するしかなく、不完全な対策だと認めている。一般の人はアプリを変える必要はないが、「暗号化済み」は「誰も見られない」と同じではない。スクショや画面録画の権限は安易に渡さないこと。",
-    "en": "Signal's president put it bluntly: Windows, Android and iOS now let AI agents scan your screen, so an encrypted chat can be scooped up by an OS-level agent the moment it appears on screen. The encryption is not broken — it is bypassed. Signal can only defend itself by blocking screenshots, and admits the fix is incomplete. Ordinary users need not switch apps, but know this: 'encrypted' on your phone does not mean 'nobody can see it' — don't hand out screenshot and screen-recording permissions lightly."
-   },
-   "src": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/"
-  },
-  {
-   "d": "2026-11-20",
-   "verdict": "skip",
-   "panic": 2,
-   "t": {
-    "zh": "腾讯混元 Hy4 全量开源：770B 旗舰权重可下载，混元系列至此全部开放",
-    "ja": "テンセント混元Hy4を全面オープンソース化：770Bフラッグシップの重みを公開、混元シリーズが全開放",
-    "en": "Tencent open-sources Hunyuan Hy4: 770B flagship weights downloadable, full series now open"
-   },
-   "why": {
-    "zh": "770B 参数、100 万上下文，听着唬人，但这模型光权重就有 1.5TB，普通人的电脑根本跑不动，也不是给你用的。真正值得看的是趋势：国产大模型从「闭源追赶」走到「开源对打」，开发者多了个免费的旗舰底座。普通用户继续用 App 就行，不用去下载权重凑热闹。",
-    "ja": "770Bパラメータ、100万コンテキストと聞くとすごいが、重みだけで1.5TBあり、普通のパソコンでは動かせないし、一般ユーザー向けでもない。本当に注目すべきは流れだ。中国の大規模モデルが「クローズドで追う」から「オープンで戦う」に変わり、開発者は無料の旗艦ベースを手に入れた。一般ユーザーはアプリを使い続ければよく、重みをダウンロードしに行く必要はない。",
-    "en": "770B parameters and a million-token context sounds huge, but the weights alone are about 1.5TB — no ordinary computer can run it, and it is not meant for you. The real story is the trend: Chinese frontier models have moved from closed catch-up to open competition, giving developers a free flagship base to build on. Ordinary users should just keep using the apps; no need to download weights for fun."
-   },
-   "src": "https://github.com/Tencent-Hunyuan/Hy4"
-  },
-  {
-   "d": "2026-11-20",
-   "verdict": "try",
-   "panic": 2,
-   "t": {
-    "zh": "ChatGPT Space 上线：页面和幻灯片变成可多人协作的画布，取代侧边栏 Library",
-    "ja": "ChatGPT Spaceが登場：ページとスライドが共同編集できるキャンバスに、Libraryに代わる",
-    "en": "ChatGPT Space arrives: pages and slides become a collaborative canvas, replacing Library"
-   },
-   "why": {
-    "zh": "Plus 用户现在就能用：新建页面、演示文稿，还能拉人一起编辑、@ChatGPT 提改动，页面还能随已连的应用自动更新。不用学新东西，会用 ChatGPT 就会用。不是革命，就是把原来散在 Library 里的文件变成了能一起改的画布。",
-    "ja": "Plusユーザーは今すぐ使える。ページやプレゼン資料を新規作成し、他の人を招いて一緒に編集し、@ChatGPTで修正を頼める。ページは接続済みアプリに合わせて自動更新もできる。新しいことを学ぶ必要はなく、ChatGPTが使えれば使える。革命ではなく、Libraryに散らばっていたファイルを共同編集できるキャンバスにしただけだ。",
-    "en": "Plus users can try it now: create pages and slide decks, invite others to edit together, ask @ChatGPT for changes, and let pages auto-update from connected apps. Nothing new to learn — if you can use ChatGPT, you can use this. Not a revolution, just the files scattered in Library turned into a canvas people can edit together."
-   },
-   "src": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
   }
  ]
 }
