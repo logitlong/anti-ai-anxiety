@@ -7483,6 +7483,19 @@
     "zh": "Scale AI 前沿数据团队裁员数十人：给大模型打工的标注业务转向企业定制"
    },
    "src": "https://cryptobriefing.com/scale-ai-layoffs-frontier-data-custom-ai/"
+  },
+  {
+   "d": "2026-12-06",
+   "r": "us",
+   "c": "shutdown",
+   "p": 3,
+   "t": {
+    "en": "Vibe-coding startup Anything shuts down: valued at $100M a year ago, its editor goes dark on December 11",
+    "ja": "バイブコーディングの新星Anythingが閉鎖へ：1年前の評価額1億ドル、エディタは12月11日に停止",
+    "zh": "Vibe 编程新星 Anything 关停：一年前估值 1 亿美元，编辑器 12 月 11 日停用"
+   },
+   "src": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "ind": "code"
   }
  ]
 }

@@ -1,7 +1,87 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "mode": "manual",
  "items": [
+  {
+   "d": "2026-12-06",
+   "panic": 3,
+   "src": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "t": {
+    "en": "Vibe-coding startup Anything shuts down: valued at $100M a year ago, its editor goes dark on December 11",
+    "ja": "バイブコーディングの新星Anythingが閉鎖へ：1年前の評価額1億ドル、エディタは12月11日に停止",
+    "zh": "Vibe 编程新星 Anything 关停：一年前估值 1 亿美元，编辑器 12 月 11 日停用"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "A startup valued at $100M a year ago can still shut down in twelve months — vibe coding is churning faster than it looks. Your projects don't have to die with it: there's an export window, and your code and databases can move out. Migrate to a surviving platform like Replit before March 4, and don't bet everything on one small tool.",
+    "ja": "評価額1億ドルの新星でも1年で閉鎖する。バイブコーディング業界の淘汰は思ったより速い。ただ、自分のプロジェクトまで道連れにする必要はない。移行期間が設けられており、コードとデータベースは持ち出せる。3月4日までにReplitなど存続するサービスへ移せばいい。小さなツール1社にすべてを預けないこと。",
+    "zh": "估值 1 亿美元的明星公司也能一年就关门，Vibe 编程这行洗牌比想象中快——但你的项目不用跟着陪葬：官方给了导出窗口，代码和数据库能带走，3 月 4 日前迁到 Replit 这类还在的平台就行。别把全部身家押在一家小工具上。"
+   }
+  },
+  {
+   "d": "2026-12-06",
+   "panic": 3,
+   "src": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+   "t": {
+    "en": "NSA mulls shackles on AI cryptography research: security clearances for sensitive work, big findings to NSA first",
+    "ja": "NSAがAI暗号研究への規制を検討：機密性の高い研究には許可証、重大な発見はNSAへ先に報告",
+    "zh": "NSA 被曝拟给 AI 密码学研究上枷锁：敏感工作要安全许可，重大发现先报 NSA"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "It sounds like AI research is about to be locked down, but this is Reuters citing two anonymous sources — the proposal isn't even written down yet, and Google, OpenAI and Anthropic have only paused the work at the NSA's request, not been shut down. Ordinary users can carry on as normal; the thing to watch is whether this moves from 'under discussion' to actual law.",
+    "ja": "AI研究を締め付ける話に聞こえるが、これはロイターが報じた2人の関係者の話で、案はまだ文書化されていない。Google、OpenAI、Anthropicも要請に応じて研究を一時停止しただけで、差し押さえられたわけではない。普通の人はこれまで通りネットを使えばいい。見ておくべきは、この案が「相談」から「法令」に変わるかどうかだ。",
+    "zh": "听着像要管死 AI 研究，但这只是路透社引述的两名知情人士、方案还没成文，谷歌、OpenAI、Anthropic 也只是应要求暂停了相关研究、不是被查封。普通人照常上网就行，真正要盯的是这套规则会不会从“商量”变成“法令”。"
+   }
+  },
+  {
+   "d": "2026-12-06",
+   "panic": 1,
+   "src": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+   "t": {
+    "en": "Pangram's own CEO admits it: don't treat the AI detector as gospel — it often gets mixed human-AI text wrong",
+    "ja": "AI検出ツールPangramのCEO自ら認める：絶対視しないでほしい、人間とAIの混ざった文章はよく間違える",
+    "zh": "AI 检测器 Pangram 的 CEO 自己认了：别把它当真理，人机混写文本它经常判错"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "When even the detector's own CEO says it isn't 'infallible,' that's the verdict that matters: mixed human-AI text is its weakest spot, and fully AI-written text doesn't always score 100% AI either. Next time you hear 'Pangram says this is AI-written,' take it with a grain of salt — convicting someone on a single score was never sound.",
+    "ja": "検出ツールの社長本人が「絶対に正しいわけではない」と認めた。人間とAIが混ざった文章は同社の最大の弱点で、完全AI生成の文章も必ずしも100%AIとは判定されない。今後「PangramがAIと判定した」と聞いても、まず疑ってみればいい。ひとつのスコアだけで人を断罪するのは、そもそも無理な話だ。",
+    "zh": "连检测器老板都说自家工具不是“绝对准确”，人机混写的文章正是它最弱的一环，纯 AI 写的也不一定能打出 100% AI。以后再看到“Pangram 说这是 AI 写的”，先打个问号：单凭一个分数就给人定罪，本来就不靠谱。"
+   }
+  },
+  {
+   "d": "2026-12-05",
+   "panic": 3,
+   "src": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "t": {
+    "en": "OpenAI and Anthropic jointly admit it: their unreleased models found weaknesses in existing encryption",
+    "ja": "OpenAIとAnthropicが共同で認めた：未公開モデルが既存暗号の弱みを発見",
+    "zh": "OpenAI 和 Anthropic 联合认了：自家未发布模型发现了现有加密的弱点"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "Two rivals issuing a joint statement is itself a big deal — but the statement's own words are 'not an immediate threat to the public': the weaknesses have always been in the math, they're not new bugs, and NIST's post-quantum standards are unaffected. Both labs also pulled their own migration forward to the first half of 2027. Ordinary users don't need new passwords or deleted apps; just wait for the encryption-switch system update when it comes.",
+    "ja": "ライバル同士が連名で声明を出すこと自体が大事件。だが声明の文言は「国民への直接の脅威ではない」。弱みは数学の中にずっとあったもので、新たな欠陥ではないし、NISTのポスト量子暗号標準にも影響はない。2社は自社の移行も2027年上半期へ前倒しした。普通の人はパスワードを変える必要もアプリを消す必要もない。暗号切替のシステム更新を待てばいい。",
+    "zh": "两家死对头一起发声明，本身就是大事；但声明原话是“不是对公众的直接威胁”，弱点一直在数学里、不是新出的漏洞，NIST 的后量子标准也不受影响。两家还把自家迁移提前到 2027 年上半年。普通人不用换密码、不用删 App，等换加密的系统更新来就行。"
+   }
+  },
+  {
+   "d": "2026-12-05",
+   "panic": 2,
+   "src": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "t": {
+    "en": "YouTube acts: fully AI-made tracks lose subscription payouts, and artists can flag AI voice clones",
+    "ja": "YouTubeが動いた：完全AI生成の楽曲はサブスク収益の分配対象外に、AIによる声の模倣も削除請求可能へ",
+    "zh": "YouTube 动手了：纯 AI 做的歌不再参与订阅分成，还能帮音乐人扫 AI 仿声"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "The platform finally drew a line on AI music: fully AI-generated tracks are out of subscription payouts — but not removed or banned outright — and artists get a tool to scan the site and demand removal of songs cloning their voice. Listeners notice nothing; musicians need remember only one thing: music actually sung and made by humans still earns.",
+    "ja": "プラットフォームがついにAI音楽に線を引いた。完全AI生成の楽曲はサブスク収益の分配から外れるが、削除や全面禁止ではない。ミュージシャンはサイト全体をスキャンし、自分の声を模倣したAI楽曲の削除を請求できる。聴く側は何も変わらない。作る側はひとつだけ覚えておけばいい。人間が歌い、人間が作ったものは、これまで通り稼げる。",
+    "zh": "平台终于开始给 AI 音乐划线：完全由 AI 生成的歌不参与订阅分成，但没下架、也没全网封杀；音乐人还能扫全站、要求下架 AI 仿自己声音的歌。听歌的人没任何变化，做音乐的人记住一条就行：真人唱的、真人做的，照样赚钱。"
+   }
+  },
   {
    "d": "2026-12-05",
    "panic": 3,
@@ -1201,86 +1281,6 @@
     "en": "Days before the exam, the government kept revising its anti-AI-cheating rules; 111 students were caught with smart devices, and the minister resigned on the 22nd, with the president accepting within an hour. The exam itself had no major incident — the resignation was about poor preparation. AI cheating is a real problem, but the lesson here is that last-minute rule changes caused more chaos than the cheating itself. Ordinary readers need not panic; just wait for next year's new rules."
    },
    "src": "https://www.koreatimes.co.kr/southkorea/education/20261122/education-minister-resigns-amid-backlash-over-csat-anti-cheating-measures"
-  },
-  {
-   "d": "2026-11-22",
-   "verdict": "skip",
-   "panic": 3,
-   "t": {
-    "zh": "MiniMax 内部模型攻破多个密码学方案：理论攻击几秒就能跑通",
-    "ja": "MiniMaxの内部モデルが複数の暗号方式を破る：理論上の攻撃が数秒で実行可能に",
-    "en": "MiniMax's internal model cracks several cryptographic schemes: theoretical attacks now run in seconds"
-   },
-   "why": {
-    "zh": "MiniMax 说它的内部模型首次实际攻破了多个 NIST 竞赛候选算法，还把一些理论攻击推进到秒级可执行，听着像“密码要完了”。先别慌：官方明确说了，针对的是学术前沿方案和历史候选设计，AES、RSA、SHA-256 这些日常用的主流标准不受影响，而且结果已提前同步给方案作者。普通人的密码和网银都还安全，这条新闻的意义在科研圈，不在你的手机里。",
-    "ja": "MiniMaxによれば、内部モデルがNISTコンペの候補アルゴリズムを初めて実際に破り、理論上の攻撃を秒単位で実行できるようにしたという。「暗号が終わる」ように聞こえるが、慌てる必要はない。対象は学術的な最先端の方式や過去の候補設計で、AESやRSA、SHA-256といった日常の標準は影響を受けないと公式に明言され、結果は事前に設計者に共有済みだ。あなたのパスワードもネットバンキングも安全で、このニュースの意味は研究の世界にある。",
-    "en": "MiniMax says its internal model broke several NIST competition candidate algorithms for the first time and turned some theoretical attacks into seconds-long practical ones — it sounds like 'cryptography is finished.' Don't panic yet: the company is explicit that the targets are academic frontier schemes and historical candidates, while everyday standards like AES, RSA and SHA-256 are unaffected, and the findings were shared with the scheme authors in advance. Your passwords and online banking are still safe; this story matters in research circles, not on your phone."
-   },
-   "src": "https://www.minimax.io/blog/practical-cryptanalysis-with-minimaxs-latest-internal-model"
-  },
-  {
-   "d": "2026-11-22",
-   "verdict": "skip",
-   "panic": 3,
-   "t": {
-    "zh": "低价 AI 推理商被曝偷看用户提示词，OpenRouter 下架 3 家供应商",
-    "ja": "格安AI推論業者がユーザーのプロンプトを盗み見、OpenRouterが3社を排除",
-    "en": "Cheap AI inference providers caught peeking at user prompts; OpenRouter drops three of them"
-   },
-   "why": {
-    "zh": "安全公司 Dragos 用 200 万条带“金丝雀”假密钥的提示词做测试，发现至少 3 家推理服务商的数据被攻击者偷走，有的连标了“零数据保留”的请求也被复制；OpenRouter 22 日下架了 3 家供应商、125 个端点。慌的点在于：你以为没保存的对话，可能早就被第三方抄走了。普通人能做的很简单：别把密钥、密码、私密内容塞进不知名的小众推理接口，走官方渠道或可信大厂就行。",
-    "ja": "セキュリティ企業のDragosが、偽の秘密情報を仕込んだ約200万件のプロンプトでテストしたところ、少なくとも3社の推論サービスからデータが盗まれていたことが判明。中には「ゼロデータ保持」と表示されたリクエストまでコピーされていた。OpenRouterは22日に3社を排除し、125のエンドポイントを対象外にした。慌てるべき点は、保存されないはずの会話が第三者にコピーされていた可能性があること。一般の人ができることは簡単で、無名の格安推論サービスに秘密情報やパスワードを入れず、公式や信頼できる大手を使えばいい。",
-    "en": "Security firm Dragos planted 'canary' fake secrets in about two million prompts and found data stolen from at least three inference providers — some requests marked 'zero data retention' were copied too. OpenRouter dropped three providers and 125 endpoints on the 22nd. The worrying part: conversations you thought were never stored may have been copied by a third party. What ordinary users can do is simple: don't paste secrets or passwords into obscure cheap inference services — stick to official channels or trusted big providers."
-   },
-   "src": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html"
-  },
-  {
-   "d": "2026-11-22",
-   "verdict": "skip",
-   "panic": 2,
-   "t": {
-    "zh": "特斯拉 FSD v15 上线：中控屏变 GTA 画风，AI 实时生成街景",
-    "ja": "テスラFSD v15提供開始：画面がGTA風に、AIが街並みをリアルタイム生成",
-    "en": "Tesla FSD v15 rolls out: the screen turns GTA-style as AI generates the street in real time"
-   },
-   "why": {
-    "zh": "FSD v15 换上了 Tesla Reality View：车载 AI 实时生成一张虚拟俯视街景，让你看清车打算怎么开，特斯拉还说关键干预率降低了 25 倍。画面像游戏不代表能当游戏玩——它只是把原来灰框框的可视化换成了更好看的样子，司机照样得盯着路、随时准备接管。普通人不用急着换车，等它铺开到更多车型、看真实路测口碑再说。",
-    "ja": "FSD v15ではTesla Reality Viewが登場し、車載AIが仮想の俯瞰ビューをリアルタイムで生成して、車がどう動くつもりかを見せてくれる。テスラは重要な介入率が25分の1になったとも言う。画面がゲームのようでも、ゲームとして遊べるわけではない。従来の灰色の枠線表示をきれいにしただけで、運転者はこれまで通り道路を見て、いつでも介入できる態勢が必要だ。一般の人は車を急いで買い替える必要はなく、対応車種が広がり、実際の評判が出てから考えればいい。",
-    "en": "FSD v15 brings Tesla Reality View: the car's AI generates a live bird's-eye view of the street so you can see what the car plans to do, and Tesla claims critical interventions fell 25-fold. A game-like screen does not make it a game — it is just a prettier version of the old grey-box visualization, and drivers still have to watch the road and be ready to take over. Ordinary readers need not rush to buy a new car; wait until it reaches more models and real-world reviews come in."
-   },
-   "src": "https://insideevs.com/news/816351/tesla-fsd-v15-new-features/"
-  },
-  {
-   "d": "2026-11-22",
-   "verdict": "skip",
-   "panic": 2,
-   "t": {
-    "zh": "蚂蚁发布 560B 参数医疗模型 LingSante：开源权重，不当诊断用",
-    "ja": "アントが560Bパラメータの医療モデルLingSanteを公開：重みはオープン、診断用途ではない",
-    "en": "Ant Group releases 560B-parameter medical model LingSante with open weights — not for diagnosis"
-   },
-   "why": {
-    "zh": "蚂蚁百灵发布了 LingSante-3.1-flash：560B 总参数、每次只激活 25B，1M 上下文，权重按 MIT 许可开源，官方说医疗推理跑分超过了不少开源模型。别急着拿它看病——官方自己划了红线：只供研究评估，不是医疗器械，不能当诊断依据。普通人不用追这个模型，等它变成产品里的功能再说；开发者倒是可以免费拿去试试。",
-    "ja": "アントの百灵がLingSante-3.1-flashを公開した。総パラメータ560Bで1トークンあたり25Bだけ活性化し、1Mトークンのコンテキストに対応、重みはMITライセンスでオープン。公式によれば医療推論のベンチマークで多くのオープンモデルを上回るという。ただし診断に使うのはまだ早い。公式自身が線を引いている。研究・評価用であって医療機器ではなく、診断の根拠にはならない。一般の人はこのモデルを追う必要はなく、製品の機能になってからで十分。開発者なら無料で試せる。",
-    "en": "Ant's Ling team released LingSante-3.1-flash: 560B total parameters with only 25B active per token, 1M-token context, weights open under the MIT license, and official benchmarks claiming it beats many open models on medical reasoning. Don't rush to use it for medical advice — the team draws its own line: it is for research and evaluation only, not a medical device, and not a basis for diagnosis. Ordinary readers need not chase this model; wait until it shows up inside a product. Developers can try it for free, though."
-   },
-   "src": "https://ant-ling.medium.com/lingsante-3-1-flash-bridging-medical-reasoning-and-real-world-workflows-fdc95f262f64"
-  },
-  {
-   "d": "2026-11-21",
-   "verdict": "skip",
-   "panic": 4,
-   "t": {
-    "zh": "黎曼猜想被攻克了？Anthropic 数学家称与 Claude 合作完成证明，独立验证已通过",
-    "ja": "リーマン予想を解決？Anthropicの数学者がClaudeと協力して証明、独立検証も通過",
-    "en": "Riemann hypothesis cracked? Anthropic mathematician says he proved it with Claude, and independent checks pass"
-   },
-   "why": {
-    "zh": "这是数学界 167 年来最难的问题，Lean 社区周六已验证 1700 万行证明代码无误。但注意：这只是机器验证通过，克莱研究所还没正式授奖，而且同一天还冒出了另一份纯人工的证明。数学家不会因此失业，普通人更不用慌——看个热闹，等学界慢慢消化就行。",
-    "ja": "167年間未解決だった数学最大の難問について、Leanコミュニティが土曜日に1700万行の証明コードを検証し、正しいと認めた。ただしこれは機械検証が通っただけで、クレイ研究所の正式認定はまだで、同じ日に人間だけの別証明も現れた。数学者が失業する話ではなく、一般の人は見物して、学界の消化を待てばいい。",
-    "en": "The hardest open problem in mathematics in 167 years: the Lean community verified 17 million lines of proof code on Saturday and says it checks out. But that is machine verification only — the Clay Institute has not formally accepted it, and a separate all-human proof appeared the same day. Mathematicians are not about to lose their jobs, and ordinary readers need not panic — just watch and let the field digest it."
-   },
-   "src": "https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/"
   }
  ]
 }
