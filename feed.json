@@ -1,7 +1,71 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "mode": "manual",
  "items": [
+  {
+   "d": "2026-12-07",
+   "panic": 3,
+   "src": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "t": {
+    "en": "OpenAI's chief scientist: AI needs a 'stopping point' — or the arms race won't stop",
+    "ja": "OpenAI首席科学者：AIに「停止点」が必要、さもなければ軍拡競争は止まらない",
+    "zh": "OpenAI 首席科学家喊话：AI 得有个「停止点」，不然军备竞赛收不了场"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "The call to stop comes from OpenAI's own chief scientist, not a regulator — and he admits slowing down alone would just hand control to whoever refuses to stop. This reads like the opening of an industry-wide negotiation, not an alarm that the plug gets pulled tomorrow. Keep using the tools as usual.",
+    "ja": "「止まれ」と言っているのは規制当局ではなくOpenAI自身の人間だ。しかも同氏は、一方的に減速すれば主導権を止まらない側に渡すだけだと認めている。つまりこれは業界全体の交渉の始まりであって、明日電源が切れるという警報ではない。普段通り使えばいい。",
+    "zh": "喊停的是 OpenAI 自己人，不是监管喊打；而且他也承认，单方面减速只会把主动权让给不停的那家——所以这话更像行业集体谈判的开场白，不是明天就要断电的警报。普通人不用跟着焦虑，该用什么模型还用什么。"
+   }
+  },
+  {
+   "d": "2026-12-07",
+   "panic": 3,
+   "src": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "t": {
+    "en": "OpenAI asks court to toss school-shooting suits: ChatGPT refused the shooter 1,800+ times; judge lets the logs go public first",
+    "ja": "OpenAI、学校銃撃事件の訴訟棄却を請求：ChatGPTは加害者を1800回以上拒否、裁判官はまず記録公開を認める",
+    "zh": "OpenAI 要求驳回校园枪击案诉讼：ChatGPT 曾 1800 多次拒绝枪手，法官先让聊天记录公开"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "This is the first case testing whether AI companies owe a duty to warn, and the hearing isn't until February — today both sides just put their filings on the table. Ordinary users needn't worry their chats will go public: the judge allowed only the specific records in the suit, with redactions, not everyone's conversations.",
+    "ja": "AI企業に通報義務があるかどうかを問う初めての裁判で、審理は来年2月。今日は双方が書類を並べただけだ。普通のユーザーが「自分のチャットが公開されるのでは」と心配する必要はない。裁判官が公開を認めたのは訴訟対象の特定の記録で、削除部分も残されている。",
+    "zh": "这是法院要判「AI 公司有没有提醒义务」的第一案，听证会要到明年 2 月，今天只是双方把文件摆上台面。普通人不用担心「聊天记录会被公开」——法官这次放行的是诉讼里的特定记录，还留了删节，不是所有对话都裸奔。"
+   }
+  },
+  {
+   "d": "2026-12-07",
+   "panic": 2,
+   "src": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+   "t": {
+    "en": "Anthropic CEO reveals: in 2024 an investor used 'mafia-style threats' to push him to oppose California's AI safety bill",
+    "ja": "Anthropic CEOが暴露：2024年、投資家が「マフィア式の脅し」でカリフォルニアAI安全法案への反対を迫った",
+    "zh": "Anthropic CEO 自曝：2024 年有投资人用「黑手党式威胁」逼他反对加州 AI 安全法案"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "This is a two-year-old story Amodei dug up to defend his 'pro-regulation but pragmatic' stance — not a fresh scandal. The bill was vetoed back then, and the regulatory fight has long since moved elsewhere. Worth a glance, not a side to pick.",
+    "ja": "これは2年前の話で、Amodei氏が「規制は支持するが現実的に」という自分の立場を弁護するために持ち出したもの。法案自体は当時否決されており、規制をめぐる主戦場はすでに別の場所に移っている。眺めるだけで十分だ。",
+    "zh": "这是两年前的旧账，Amodei 翻出来是为自己「支持监管但讲求可行」的立场辩护，不是新爆出来的丑闻。法案当年就被否决了，监管大戏的主战场早已换到别处。吃瓜看看就好，不用跟着站队。"
+   }
+  },
+  {
+   "d": "2026-12-07",
+   "panic": 1,
+   "src": "https://cohere.com/blog/transcribe-2",
+   "t": {
+    "en": "Cohere open-sources Transcribe 2 speech models: free to download, and the 450M Nano runs on a laptop",
+    "ja": "Cohere、音声書き起こしモデルTranscribe 2をオープン化：無料でダウンロード可、450Mの小型版はノートPCでも動く",
+    "zh": "Cohere 开源语音转写模型 Transcribe 2：免费可下载，450M 小模型就能跑在笔记本上"
+   },
+   "verdict": "try",
+   "why": {
+    "en": "Open-source under Apache 2.0, with a free demo on Hugging Face — no sign-up, no payment. If you need meeting or podcast transcription, just try it: word-level timestamps and auto language detection are built in. If you don't, just knowing a free tool exists is enough.",
+    "ja": "オープンソースでApache 2.0、Hugging Faceでオンライン試用もでき、登録も課金も不要。録音や会議、ポッドキャストの書き起こしが必要ならすぐ試せる。単語単位のタイムスタンプと自動言語検出も付いている。不要な人は、無料の道具があると知っておくだけでいい。",
+    "zh": "开源、Apache 2.0 协议，Hugging Face 上有在线试用，不用注册也不用付费。需要转写录音、会议、播客的直接去试，词级时间戳和自动识别语言都是现成的；不需要的，知道有这么个免费工具就行。"
+   }
+  },
   {
    "d": "2026-12-06",
    "panic": 3,
@@ -1217,70 +1281,6 @@
     "en": "Alexandr Wang uses the Riemann Hypothesis proof to argue that AI's intelligence gap is already closed — what remains is domain know-how and experimentation — and that humanity's choices over the next year will decide the outcome. Musk chimed in on X with 'welcome to the singularity.' Heavy words, but two caveats: the Riemann proof itself has not been formally accepted by mathematicians, and the essay announces no concrete change at Meta. A big name sounding the alarm is commentary, not a timetable. Ordinary readers can carry on as usual."
    },
    "src": "https://www.aljazeera.com/amp/economy/2026/11/23/ai-superintelligence-arriving-warns-top-meta-executive"
-  },
-  {
-   "d": "2026-11-23",
-   "verdict": "skip",
-   "panic": 2,
-   "t": {
-    "zh": "小鹏世界模型 X-World 1.6：云端造一座“城市数字分身”，智驾随便重跑验证",
-    "ja": "小鵬のワールドモデルX-World 1.6：クラウドに「都市のデジタルツイン」を作り、自動運転を何度でも検証",
-    "en": "XPeng's X-World 1.6 builds a 'digital twin city' in the cloud to replay self-driving tests"
-   },
-   "why": {
-    "zh": "新版能在云端复现一座城市的空间和时间记忆，某路段施工半年前后的样子都能回去重跑同一段测试，操控延迟还压到 426 毫秒。这是给智驾研发省钱省时间的仿真工具，不是你马上能开上的车。自动驾驶越卷，测试越便宜，对乘客反而是好事，不用慌。",
-    "ja": "新版はクラウドで都市の空間と時間の記憶を再現できる。ある区間の半年にわたる工事の前後を呼び戻し、同じテストを何度でも走らせられる。操作遅延も426ミリ秒まで短縮された。これは自動運転の開発を安く速くするシミュレーション道具で、明日乗れる車ではない。競争が激しくなればテストは安くなり、乗る側にはむしろ良い話だ。慌てる必要はない。",
-    "en": "The new version can recreate a city's spatial and temporal memory in the cloud — rewind a roadwork stretch to before, during, or after six months of construction and rerun the same test, with control latency down to 426 ms. This is a simulation tool that makes self-driving R&D cheaper and faster, not a car you can drive tomorrow. The fiercer the competition, the cheaper the testing — good news for passengers, not a reason to panic."
-   },
-   "src": "https://www.ithome.com/1/031/212.htm"
-  },
-  {
-   "d": "2026-11-23",
-   "verdict": "skip",
-   "panic": 2,
-   "t": {
-    "zh": "记忆张量联手英伟达开源 MemT-1.0-Pro：554B 参数，模型自带“记忆”",
-    "ja": "MemTensorとNVIDIA、MemT-1.0-Proをオープンソース化：554Bパラメータ、モデル自体が「記憶」を持つ",
-    "en": "MemTensor and Nvidia open-source MemT-1.0-Pro: a 554B-parameter model with built-in memory"
-   },
-   "why": {
-    "zh": "这个模型把记忆直接做进架构里，不用每次都靠外挂检索翻聊天记录，在 11 项记忆评测里平均分拿了第一。听着很玄，但对普通人来说就是一句话：以后 AI 记住你偏好的方式可能会更便宜、更自然。现在只是开源发布，离进你手机里的助手还有一段路，不用急着学。",
-    "ja": "このモデルは記憶をアーキテクチャに直接組み込み、その都度外部の検索で会話履歴を引く必要がない。11項目の記憶ベンチマークで平均スコア1位を取った。玄妙に聞こえるが、一般の人にとっての意味は一言で言える。AIがあなたの好みを覚える方法が、今後もっと安く自然になるかもしれないということだ。今はオープンソース公開の段階で、スマホの助手に入るまでにはまだ距離がある。急いで学ぶ必要はない。",
-    "en": "This model builds memory directly into its architecture instead of relying on external retrieval to dig through chat history, and it took the top average score across 11 memory benchmarks. It sounds arcane, but for ordinary people it boils down to one thing: the way AI remembers your preferences may get cheaper and more natural. This is just an open-source release for now — still a long way from the assistant on your phone, so no need to rush to learn it."
-   },
-   "src": "https://www.jiemian.com/article/15363432.html"
-  },
-  {
-   "d": "2026-11-23",
-   "verdict": "skip",
-   "panic": 2,
-   "t": {
-    "zh": "自变量发布具身模型 WALL-OSS-1.0：机器人不练题也能上手，312 项任务零样本成功 55%",
-    "ja": "自変量、具身モデルWALL-OSS-1.0を発表：練習なしでロボットが動き、312タスクでゼロショット成功率55%",
-    "en": "X Square Robot unveils WALL-OSS-1.0: robots handle new tasks without task-specific training, 55% zero-shot success"
-   },
-   "why": {
-    "zh": "它把视觉、语言和动作放进同一套预训练里学，312 项没练过的真机任务直接上手，成功率 55.1%。数字看着离谱，但注意：这是自家评测，而且完整旗舰权重还没全放出来，只有 Lite 版权重可下载。机器人进工厂、进家庭还早，普通人先看热闹就行，不用担心明天就被机器人抢饭碗。",
-    "ja": "視覚・言語・動作を同じ事前学習にまとめて学ばせ、練習していない312項目の実機タスクに直接挑み、成功率55.1%を出した。数字はすごいが、注意点がある。これは自社評価であり、フラッグシップの重みはまだ全部公開されておらず、ダウンロードできるのはLite版だけだ。ロボットが工場や家庭に入るのはまだ先の話。一般の人は見物していればよく、明日ロボットに仕事を奪われる心配はいらない。",
-    "en": "It learns vision, language, and action together in one pretraining run, then tackles 312 never-practiced real-robot tasks directly, with a 55.1% success rate. The number looks wild, but two caveats: it's the company's own evaluation, and the full flagship weights aren't all out yet — only the Lite version is downloadable. Robots entering factories and homes is still a long way off. Ordinary readers can just watch the show; no need to worry about a robot taking your job tomorrow."
-   },
-   "src": "https://agidaily.cc/articles/x-square-wall-oss-1-0-zero-shot"
-  },
-  {
-   "d": "2026-11-22",
-   "verdict": "skip",
-   "panic": 3,
-   "t": {
-    "zh": "韩国高考防 AI 作弊翻车，教育部长引咎辞职",
-    "ja": "韓国の大学入試でAIカンニング対策が混乱、教育相が引責辞任",
-    "en": "South Korea's education minister resigns after AI-cheating measures chaos at the college entrance exam"
-   },
-   "why": {
-    "zh": "韩国高考前几天，政府对防 AI 作弊的规定改了又改，111 名考生因违规带智能设备被查，部长 22 日辞职、总统 1 小时内就批了。考试本身没出大事故，辞职是为准备不足担责——AI 作弊是真问题，但这场风波的教训是“临时改规则比作弊本身更乱”，普通人不用跟着焦虑，安心等明年的新规就行。",
-    "ja": "試験の数日前に政府がAIカンニング対策のルールを何度も変更し、111人がスマート機器の持ち込みで摘発され、22日に教育相が辞任、大統領は1時間で受理した。試験自体に大きな事故はなく、辞任は準備不足の責任を取ったもの。AIカンニングは本物の問題だが、この騒動の教訓は「直前のルール変更のほうがカンニングより混乱を招く」ということ。一般の人は慌てず、来年の新ルールを待てばいい。",
-    "en": "Days before the exam, the government kept revising its anti-AI-cheating rules; 111 students were caught with smart devices, and the minister resigned on the 22nd, with the president accepting within an hour. The exam itself had no major incident — the resignation was about poor preparation. AI cheating is a real problem, but the lesson here is that last-minute rule changes caused more chaos than the cheating itself. Ordinary readers need not panic; just wait for next year's new rules."
-   },
-   "src": "https://www.koreatimes.co.kr/southkorea/education/20261122/education-minister-resigns-amid-backlash-over-csat-anti-cheating-measures"
   }
  ]
 }
