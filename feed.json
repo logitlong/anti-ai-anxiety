@@ -1,7 +1,87 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "mode": "manual",
  "items": [
+  {
+   "d": "2026-12-08",
+   "panic": 2,
+   "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "t": {
+    "en": "Google releases Nano Banana 3: images can finally be edited layer by layer",
+    "ja": "Google、Nano Banana 3を発表：画像をレイヤーごとに分解して編集可能に",
+    "zh": "谷歌发布 Nano Banana 3：图片终于能像图层一样拆开改了"
+   },
+   "verdict": "try",
+   "why": {
+    "en": "No more regenerating the whole picture to fix one detail — tap an object, recolor it, and the rest stays put, right in the Gemini app. It removes repetitive work, not the designer's judgment.",
+    "ja": "画像全体を作り直さず、ワンタップで1つの物体だけ色を変えられる。Geminiアプリでそのまま使える。繰り返し作業は減るが、センスと判断は人の仕事のまま。",
+    "zh": "修图不用再一遍遍重抽整张图，点一下就能只改一个物件、换个颜色，Gemini 应用里直接能用。设计师的活不会被一键取代——它省的是重复劳动，审美和取舍还是人的。"
+   }
+  },
+  {
+   "d": "2026-12-08",
+   "panic": 2,
+   "src": "https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkcmecm3057130.shtml",
+   "t": {
+    "en": "Alibaba launches HappyWan: 45-second videos with sound in one shot, at half the rival's price",
+    "ja": "アリババ、動画生成モデルHappyWanを発表：45秒の有声動画を1回で、価格は競合の半分",
+    "zh": "阿里发布视频模型 HappyWan：一次生成 45 秒有声视频，价格只有对手一半"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "Videos keep getting longer and cheaper, lowering the bar for short dramas and ads. No need to rush to learn it — wait until your editing apps plug it in, then just use it.",
+    "ja": "動画はさらに長く、さらに安くなり、ショートドラマや広告のハードルがまた下がった。慌てて学ぶ必要はなく、編集ツールに組み込まれてから気軽に使えばいい。",
+    "zh": "视频越来越长、越来越便宜，短剧和广告的门槛又降了一截。对普通人来说不用急着学——先等剪映、即梦这些工具把它接进来，顺手用就行。"
+   }
+  },
+  {
+   "d": "2026-12-08",
+   "panic": 3,
+   "src": "https://www.geekwire.com/2026/microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-model-releases/",
+   "t": {
+    "en": "Microsoft president tells Congress: AI is 'slipping beyond our control' — legislate in the first half of 2027",
+    "ja": "マイクロソフト社長が議会に訴え：AIは「制御を超えつつある」、2027年前半の立法を",
+    "zh": "微软总裁喊话国会：AI「正在失控」，2027 年上半年必须立法管住最危险的能力"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "A giant asking to be regulated is a sign the industry knows self-policing isn't enough. But this is only a call — no bill exists yet. For most people, just watch: any real change would land on how models get released, not on everyday use.",
+    "ja": "大手自ら規制を求めるのは、自主規制だけでは足りないと業界も感じている証拠。ただ、まだ呼びかけの段階で、法案はこれから。一般の人は様子見でよく、変わるとしてもモデルの公開プロセスの話。",
+    "zh": "巨头自己要求被管，说明行业也觉得光靠自觉不够了。但这只是呼吁，法案八字还没一撇。对普通人来说，盯着看就行——真立法了，变化也是落在模型发布流程上，不是你的日常使用。"
+   }
+  },
+  {
+   "d": "2026-12-08",
+   "panic": 2,
+   "src": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+   "t": {
+    "en": "Anthropic bans Claude from researching how to break widely used encryption",
+    "ja": "Anthropic、Claudeに新たな禁止事項：汎用暗号の解読研究に使うことを禁止",
+    "zh": "Anthropic 给 Claude 上了新禁令：不许用它研究怎么破解通用加密"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "A follow-up to last week's 'AI found a weakness in encryption' scare: the lab is blocking the path itself, affecting under 0.006% of sessions. Nothing changes for you — no need to change passwords or banking habits.",
+    "ja": "先週の「AIが暗号の弱点を見つけた」騒動の後始末で、研究所が自ら道を塞いだ。影響を受ける会話は1万分の1未満。一般の人はパスワードもネットバンキングも変える必要はない。",
+    "zh": "这是上周「AI 发现加密弱点」风波的后续动作：实验室自己先把路堵上，影响的会话不到万分之一。对普通人没影响——你的密码和网银不用换，照常用就行。"
+   }
+  },
+  {
+   "d": "2026-12-08",
+   "panic": 2,
+   "src": "https://36kr.com/newsflashes/4103283688130056",
+   "t": {
+    "en": "AgiBot's Genie G2 humanoid starts factory work: loading chip-test trays around the clock",
+    "ja": "智元の人型ロボット精霊G2が工場入り：半導体テストラインで搬送作業、24時間2交代",
+    "zh": "智元人形机器人精灵 G2 进厂了：在芯片封测产线干上下料，24 小时两班倒"
+   },
+   "verdict": "skip",
+   "why": {
+    "en": "The robot is finally doing repetitive work on a real production line, not performing on a stage. But this is only a first trial run, moving trays on a fixed routine. Factory jobs won't vanish overnight — people who can operate and maintain robots will be in more demand.",
+    "ja": "展示会のパフォーマンスではなく、量産ラインで実際に繰り返し作業を始めた。とはいえまだ最初の試運転で、やっているのはトレイ運搬という定型作業。工場の仕事が一夜で消えることはなく、ロボットを扱える人の方が重宝される。",
+    "zh": "机器人终于不是在展台上表演，而是真进了量产车间干重复活。但这只是第一批试运行，干的还是搬托盘这种固定流程。工厂岗位不会一夜消失，倒是会操作、会维护机器人的人会更吃香。"
+   }
+  },
   {
    "d": "2026-12-07",
    "panic": 3,
@@ -1201,86 +1281,6 @@
     "en": "Anthropic bundled the scattered connectors (email, calendar, cloud drives) and skills (teaching Claude your way of working) into plugins in one directory — free plans included. It sounds like something new to learn, but it's the opposite: where you once configured each piece separately, one plugin now installs the skill and its connections together. If you're curious, browse the Plugins page in Claude and add one that looks handy; if not, you lose nothing — your old connectors and skills are still there."
    },
    "src": "https://dev.to/fathomnews/chatgpt-rival-claude-gets-an-app-store-with-10000-add-ons-3jee"
-  },
-  {
-   "d": "2026-11-23",
-   "verdict": "skip",
-   "panic": 2,
-   "t": {
-    "zh": "Google 搜索能“读”你的钱包和网盘了：Personal Intelligence 接入 Wallet、Drive",
-    "ja": "Google検索が財布とドライブを「読む」ように：Personal IntelligenceがWalletとDriveに対応",
-    "en": "Google Search can now 'read' your wallet and Drive: Personal Intelligence adds Wallet and Drive"
-   },
-   "why": {
-    "zh": "Google 宣布 AI Mode 的 Personal Intelligence 再扩围：先接 Wallet（帮你算信用卡返现），接下来几周接 Drive 和 Gemini 应用，Gmail、日历、照片本来就已经在列。听着像隐私大放送，但它是 opt-in 的——不点“连接”就什么都不会发生，而且随时能断开。普通人不用慌：不想要就别开；开了也能在回答下方的 Personalization 图标里看到它用了哪些信息。",
-    "ja": "Google は AI Mode の Personal Intelligence をさらに広げると発表した。まず Wallet をつなぎ（クレジットカードの還元を計算してくれる）、数週間以内に Drive と Gemini アプリも加わる。Gmail、カレンダー、写真はもともと対象だ。「プライバシーの大放出か」と聞こえるが、これはオプトインだ。「接続」を押さなければ何も起きないし、いつでも切れる。一般の人は慌てる必要はない。いらなければ開かなければいい。開いた場合も、回答の下の Personalization アイコンから、どの情報が使われたか確認できる。",
-    "en": "Google is expanding Personal Intelligence in AI Mode: Wallet first (it can work out your credit-card rewards), with Drive and the Gemini app following in the coming weeks; Gmail, Calendar and Photos were already in. It sounds like a privacy giveaway, but it's opt-in — nothing happens unless you tap connect, and you can disconnect anytime. Ordinary users needn't panic: leave it off if you don't want it, and if you do turn it on, the Personalization icon under each answer shows what information it used."
-   },
-   "src": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
-  },
-  {
-   "d": "2026-11-23",
-   "verdict": "skip",
-   "panic": 2,
-   "t": {
-    "zh": "DeepMind 让 Gemini 智能体小队改进量子算法：有的步骤快了 290 倍，还都经过 Lean 验算",
-    "ja": "DeepMind、Geminiエージェントチームで量子アルゴリズムを改善：一部は290倍高速に、すべてLeanで検証済み",
-    "en": "DeepMind has Gemini agent teams improve quantum algorithms: one routine 290x faster, all Lean-verified"
-   },
-   "why": {
-    "zh": "Gemini 4 的智能体小队在 Lean 定理证明器里改写量子算法：arcsin 这个常用算术步骤号称快了 290 倍，核聚变模拟便宜了约 12 倍，而且每一步都有机器核验的正确性证明。数字很吓人，但离“量子计算机明天就能用”还差十万八千里——这是在给未来的量子硬件铺路，不是给你的电脑加速。普通人看看热闹就行，顺便记住一个趋势：AI 做科研，正在从“猜答案”变成“拿证明说话”。",
-    "ja": "Gemini 4 のエージェントチームが、Lean 定理証明器の中で量子アルゴリズムを書き直した。arcsin というよく使われる算術ルーチンは 290 倍速くなったとされ、核融合シミュレーションは約 12 倍安くなり、しかも各ステップに機械で検証された正しさの証明が付いている。数字はすごいが、「量子コンピューターが明日から使える」には程遠い。これは未来の量子ハードウェアへの布石であり、あなたのパソコンを速くする話ではない。一般の人は見物していれば十分だ。ただ、ひとつの流れだけ覚えておこう。AI の科学研究は「答えを当てる」から「証明で語る」へと移りつつある。",
-    "en": "Teams of Gemini 4 agents rewrote quantum algorithms inside the Lean theorem prover: the everyday arcsin routine is claimed 290x faster, fusion simulations about 12x cheaper, and every step carries a machine-checked proof of correctness. The numbers are dramatic, but 'quantum computers usable tomorrow' is still a long way off — this is groundwork for future quantum hardware, not a speed-up for your laptop. Ordinary readers can just enjoy the show, and note one trend: AI research is shifting from guessing answers to arguing with proofs."
-   },
-   "src": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
-  },
-  {
-   "d": "2026-11-23",
-   "verdict": "skip",
-   "panic": 3,
-   "t": {
-    "zh": "Anthropic 推出 Claude Ship：AI 审代码、修代码，还能替团队点头合并",
-    "ja": "Anthropic、Claude Shipを発表：AIがコードをレビューし、修正し、承認まで行う",
-    "en": "Anthropic launches Claude Ship: AI reviews code, fixes it, and approves merges for your team"
-   },
-   "why": {
-    "zh": "三只 Agent 分工：Code Review 审 PR，PR Steward 修 CI 失败和合并冲突，Claude Approvals 按团队自己写的规则决定哪些改动能自动批准。听着像程序员要失业了，但注意两点：现在只是 beta、只对 Team 和 Enterprise 的 GitHub 仓库开放，而且官方自己都建议先开“只观察”模式。普通人不用管；写代码的人可以先围观，等它从 beta 毕业再说。",
-    "ja": "3つのエージェントが分担する。Code ReviewがPRを審査し、PR StewardがCIの失敗やマージ競合を直し、Claude Approvalsがチーム自身のルールに従って自動承認できる変更を決める。「プログラマーが失業する」と聞こえるが、注意点が2つある。今はベータ版で、TeamとEnterpriseのGitHubリポジトリ限定であり、公式自身もまず「観察のみ」モードを勧めている。一般の人は気にしなくてよく、コードを書く人も、ベータを卒業するまで様子見で十分だ。",
-    "en": "Three agents split the job: Code Review checks the PR, PR Steward fixes failing CI and merge conflicts, and Claude Approvals decides which changes can be auto-approved under rules each team writes itself. It sounds like programmers are done for, but two caveats: it's beta only, limited to Team and Enterprise GitHub repos, and Anthropic itself suggests starting in observe-only mode. Ordinary readers can ignore it; developers can watch from the sidelines until it graduates from beta."
-   },
-   "src": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/"
-  },
-  {
-   "d": "2026-11-23",
-   "verdict": "skip",
-   "panic": 2,
-   "t": {
-    "zh": "OpenAI 联手思科开源 Shirudo：让 AI Agent 给 Linux 内核打“临时补丁”",
-    "ja": "OpenAIとシスコがShirudoをオープンソース化：AIエージェントがLinuxカーネルに「仮のパッチ」を当てる",
-    "en": "OpenAI and Cisco open-source Shirudo: AI agents write temporary kernel shields for Linux"
-   },
-   "why": {
-    "zh": "漏洞公开到补丁装好之间总有个空窗期，Shirudo 让 Agent 用 eBPF 写个带签名的临时“盾”，先堵住会被攻击的路径，正式补丁再慢慢装。部署前还要人签字点头，不是 AI 自己说了算。这是运维和安全圈的工具，跟普通用户没关系——你的电脑不用装，也不用学。",
-    "ja": "脆弱性が公開されてからパッチが行き渡るまでには空白期間がある。ShirudoはエージェントにeBPFで署名付きの仮の「盾」を書かせ、攻撃される経路を先に塞ぎ、正式パッチはゆっくり配る。展開前には人の承認が必要で、AIが勝手に決めるわけではない。これは運用とセキュリティの世界の道具で、一般ユーザーには関係ない。自分のPCに入れる必要も、学ぶ必要もない。",
-    "en": "There's always a gap between a vulnerability going public and the patch landing everywhere. Shirudo lets agents write a signed, temporary eBPF 'shield' that blocks the exploitable path first, while the real patch rolls out slowly. A human still has to sign off before deployment — the AI doesn't decide alone. This is a tool for ops and security teams, not ordinary users: nothing to install on your computer, nothing to learn."
-   },
-   "src": "https://blogs.cisco.com/news/expanding-the-defenders-window-with-self-defending-infrastructure"
-  },
-  {
-   "d": "2026-11-23",
-   "verdict": "skip",
-   "panic": 3,
-   "t": {
-    "zh": "Meta 首席 AI 官发长文：超级智能已经到了，未来一年决定人类结局",
-    "ja": "MetaのAI責任者が長文を発表：超知能はもう到来、この1年が人類の結末を決める",
-    "en": "Meta's chief AI officer declares superintelligence has arrived, and the next year decides humanity's fate"
-   },
-   "why": {
-    "zh": "Alexandr Wang 借黎曼猜想证明说事：AI 的智力短板已经补上，剩下的只是领域知识和实验条件，未来一年人类的选择将决定结局。马斯克也在 X 上跟了一句“欢迎来到奇点”。话说得很重，但注意两点：黎曼证明本身还没被数学界正式接受，而且这篇长文没有宣布 Meta 要改变任何具体做法。大佬喊话是舆论，不是时间表，普通人照常生活就行。",
-    "ja": "Alexandr Wangはリーマン予想の証明を引き合いに、AIの知能面の弱点はもう埋まり、残るのは専門知識と実験条件だけだとして、この1年の人類の選択が結末を決めると主張した。マスクもXで「特異点へようこそ」と続いた。重い言葉だが、2点注意したい。リーマン予想の証明自体はまだ数学界に正式に認められておらず、この長文でMetaが何か具体的な方針転換を発表したわけでもない。大物の発言は世論であって予定表ではない。一般の人は普段通りに過ごせばいい。",
-    "en": "Alexandr Wang uses the Riemann Hypothesis proof to argue that AI's intelligence gap is already closed — what remains is domain know-how and experimentation — and that humanity's choices over the next year will decide the outcome. Musk chimed in on X with 'welcome to the singularity.' Heavy words, but two caveats: the Riemann proof itself has not been formally accepted by mathematicians, and the essay announces no concrete change at Meta. A big name sounding the alarm is commentary, not a timetable. Ordinary readers can carry on as usual."
-   },
-   "src": "https://www.aljazeera.com/amp/economy/2026/11/23/ai-superintelligence-arriving-warns-top-meta-executive"
   }
  ]
 }
