@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "mode": "manual",
  "items": [
+  {
+   "d": "2026-12-09",
+   "verdict": "wait",
+   "panic": 2,
+   "t": {
+    "zh": "谷歌 Gemini 办公智能体全球上线：Claude、OpenAI 都能接，还有自带邮箱的「AI 同事」",
+    "ja": "GoogleのGemini業務エージェントが全世界展開：ClaudeもOpenAIも使え、メール付き「AI同僚」も",
+    "en": "Google takes its Gemini office agent global: Claude and OpenAI inside, plus AI coworkers with their own email"
+   },
+   "why": {
+    "zh": "办公智能体终于从试点走向全员，但分批上线、轮到你还要几周，OpenAI 的模型下周才进预览。普通人不用急着换工作流——等它进你的 Gmail 和文档里再顺手试，模型三家任选，倒是不用站队了。",
+    "ja": "オフィス向けAIエージェントがついに全世界へ展開。ただし順次提供で、自分の番が来るのは数週間先、OpenAIモデルは来週からプレビュー。慌てて仕事の流れを変える必要はなく、Gmailやドキュメントに届いてから気軽に試せばいい。モデルは3社から選べるので、乗り換えの心配もない。",
+    "en": "Google's office agent is finally going global — but it's a phased rollout, your turn may take weeks, and OpenAI models only arrive in preview next week. No need to rethink your workflow now; try it when it shows up inside your Gmail and Docs. With three model families to pick from, there's no lock-in to worry about."
+   },
+   "src": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+  },
+  {
+   "d": "2026-12-09",
+   "verdict": "skip",
+   "panic": 2,
+   "t": {
+    "zh": "大晓机器人开源世界动作模型 Kairos 3.2：看人类视频就能学会干活，登顶五个机器人榜单",
+    "ja": "ACE ROBOTICS、世界動作モデルKairos 3.2をオープンソース化：人間の動画から作業を学習、5つのベンチマークで首位",
+    "en": "ACE Robotics open-sources Kairos 3.2: a world-action model that learns robot skills from human video, topping five benchmarks"
+   },
+   "why": {
+    "zh": "机器人不用再靠一条条真机演示学手艺，看人类视频就能举一反三，这是具身智能往前迈的一大步。但对普通人来说，它还只是开发者手里的开源权重——家里的扫地机器人明天不会突然学会擦桌子，等产品落地再看。",
+    "ja": "ロボットが実機デモなしに人間の動画から作業を学べるようになった。具身知能の大きな一歩だが、一般の人にはまだ開発者向けのオープンウェイト。家庭用ロボットが明日いきなり進化するわけではなく、製品化を待てばいい。",
+    "en": "Robots can now learn jobs from watching human videos instead of needing endless real-robot demos — a real step for embodied AI. But for most people it's still an open weight in developers' hands; your home robot won't suddenly learn new chores tomorrow. Wait for products."
+   },
+   "src": "https://www.channelnewsasia.com/media-release/ace-robotics-open-sources-kairos-32-world-action-model-learns-zero-shot-and-in-context-robot-skills-egocentric-human-data-6651461"
+  },
+  {
+   "d": "2026-12-09",
+   "verdict": "skip",
+   "panic": 1,
+   "t": {
+    "zh": "韩国政府松绑：16.4 万亿韩元砸向 AI 数据中心和芯片厂，审批一路绿灯",
+    "ja": "韓国政府、AIデータセンターと半導体に16.4兆ウォン：許認可を大幅に緩和",
+    "en": "South Korea fast-tracks $12.4B in AI data centers and chip fabs, easing permits"
+   },
+   "why": {
+    "zh": "政府给 AI 基建开绿灯，两个 7 万亿韩元的数据中心加上芯片厂，总盘子约 124 亿美元。这是国家层面的算力竞赛，普通人不用慌——你的工作不会因为隔壁国家建了两个数据中心就变样，先看它能不能真的招到电和人。",
+    "ja": "韓国政府がAIインフラにゴーサイン。2か所の7兆ウォンデータセンターと半導体工場で、総額約124億ドル。国家レベルの計算資源競争で、一般の人が慌てる話ではない。電気と人材が本当に集まるか、まずは様子見。",
+    "en": "Seoul is fast-tracking AI data centers and chip fabs worth about $12.4 billion. It's a national race for compute, not something that changes your job tomorrow — watch whether they can actually secure the power and people first."
+   },
+   "src": "https://en.nocutnews.co.kr/news/6618909"
+  },
   {
    "d": "2026-12-08",
    "panic": 2,
@@ -1233,54 +1281,6 @@
     "en": "He resigned on November 12, the chair said on the 17th there was no plan to bring him back, and on the 23rd the board unanimously reversed itself; the stock jumped about 30% in a day and roughly $1 trillion of market value came back. Faster than a TV drama — but for ordinary people the story is over: same chips, same AI, and a boardroom saga doesn't change how you use the models in your hands. What's genuinely unfinished is the congressional testimony and internal investigation in early December. That's the next episode."
    },
    "src": "https://www.aljazeera.com/economy/2026/11/23/nvidia-board-reinstates-jensen-huang-as-ceo"
-  },
-  {
-   "d": "2026-11-23",
-   "verdict": "skip",
-   "panic": 2,
-   "t": {
-    "zh": "智谱发布 GLM-5.4：7500 亿参数“循环”两遍，号称有 2~3 万亿的本事",
-    "ja": "Z.ai、GLM-5.4を発表：7500億パラメータを「2周」させ、2～3兆級の実力をうたう",
-    "en": "Z.ai releases GLM-5.4: a 750B model that 'loops' twice, claiming 2–3 trillion-level ability"
-   },
-   "why": {
-    "zh": "新招叫 Loop Transformer：28 层共享权重来回跑两遍，参数不增加、算力只多一点，官方说能打出 2~3T 级模型的水平。听着像白嫖算力，但注意这是厂商自己的说法、基准成绩还没公开，而且模型自己都承认容易陷入“马拉松式思考”——想得太多、想得太久。普通人不用换模型，等等开源权重和独立评测再说。",
-    "ja": "新しい手は Loop Transformer。28層の共有重みを2周させることで、パラメータを増やさず、計算量も少しだけ増やして、公式によれば2～3兆パラメータ級の性能を出すという。計算力をただで手に入れたように聞こえるが、これはメーカー自身の主張で、ベンチマーク結果はまだ公開されていない。しかもモデル自身、「マラソン思考」に陥りやすいと認めている。考えすぎて、考えが長すぎるのだ。一般の人はモデルを乗り換える必要はない。オープンウェイトと独立した評価を待てばいい。",
-    "en": "The trick is called Loop Transformer: 28 shared-weight layers run twice, adding barely any parameters or compute, and Z.ai claims 2–3 trillion-parameter-level performance. It sounds like free compute, but that's the vendor's own claim — no benchmark results are public yet — and the model itself admits it can fall into 'marathon thinking': thinking too much, for too long. Ordinary users don't need to switch models; wait for the open weights and independent tests."
-   },
-   "src": "https://z.ai/blog/glm-5.4"
-  },
-  {
-   "d": "2026-11-23",
-   "verdict": "skip",
-   "panic": 2,
-   "t": {
-    "zh": "GPT-6.2 Sol 进了 ChatGPT 聊天栏：付费用户先用，GPT-5.6 定于 12 月 23 日退役",
-    "ja": "GPT-6.2 SolがChatGPTのチャット欄へ：有料ユーザーが先行、GPT-5.6は12月23日に退役",
-    "en": "GPT-6.2 Sol reaches ChatGPT's Chat tab: paid users first, GPT-5.6 to retire December 23"
-   },
-   "why": {
-    "zh": "一周前才在 Work 和 Codex 上线的新模型，现在轮到日常聊天栏：Plus、Pro、Business、Enterprise 都能用，读图和按指令办事据说强了不少。免费用户还留在 GPT-6 Luna，不用急。顺便官方定了旧模型的退役日：GPT-5.6 Sol 和 Terra 12 月 23 日下线。模型换代现在是按月算的，习惯就好——你的聊天记录不会跟着旧模型一起消失。",
-    "ja": "1週間前に Work と Codex で登場した新モデルが、今度は日常のチャット欄へ。Plus、Pro、Business、Enterprise が使え、画像の読み取りや指示への対応がかなり良くなったという。無料ユーザーは GPT-6 Luna のままで、急ぐ必要はない。ついでに旧モデルの退役日も決まった。GPT-5.6 Sol と Terra は 12 月 23 日に終了する。モデルの世代交代は今や月単位の話だ。慣れるしかない。あなたのチャット履歴が旧モデルと一緒に消えるわけではない。",
-    "en": "The new model that arrived in Work and Codex a week ago now powers the everyday Chat tab for Plus, Pro, Business and Enterprise, reportedly much better at reading images and following instructions. Free users stay on GPT-6 Luna — no rush. OpenAI also set the retirement date for the old models: GPT-5.6 Sol and Terra leave on December 23. Model generations now turn over monthly; get used to it — your chat history won't disappear with the old model."
-   },
-   "src": "https://www.digitaltrends.com/computing/chatgpt-is-getting-a-chat-tuned-gpt-6-2-sol-and-it-can-offer-to-watch-for-a-price-drop/"
-  },
-  {
-   "d": "2026-11-23",
-   "verdict": "try",
-   "panic": 2,
-   "t": {
-    "zh": "Claude 变“应用商店”了：连接器和 skill 合并成插件，1 万多个任挑",
-    "ja": "Claudeが「アプリストア」に：コネクターとスキルがプラグインに統合、1万件以上から選べる",
-    "en": "Claude turns into an 'app store': connectors and skills merge into plugins, 10,000+ to pick from"
-   },
-   "why": {
-    "zh": "Anthropic 把原来散在各处的连接器（连邮箱、日历、网盘）和 skill（教 Claude 按你的套路干活）打包成插件，统一放进一个目录，免费版也能用。听着像又要学新东西，其实恰恰相反：以前要一个个配，现在一个插件装好、技能和连接一次到位。想试就打开 Claude 的 Plugins 页面逛逛，装一个顺手的；不想试也完全没损失——旧的连接器和 skill 都还在。",
-    "ja": "Anthropic は、これまで散らばっていたコネクター（メールやカレンダー、クラウドへの接続）とスキル（Claude にあなたのやり方を教えるもの）をプラグインとしてまとめ、ひとつのディレクトリに集めた。無料版でも使える。「また新しいことを覚えるのか」と聞こえるが、実は逆だ。以前はひとつずつ設定が必要だったのが、今はプラグインをひとつ入れるだけで、スキルも接続も一度にそろう。試したければ Claude の Plugins ページをのぞいて、気に入ったものをひとつ入れてみればいい。試さなくても損はない。昔のコネクターやスキルはそのままだ。",
-    "en": "Anthropic bundled the scattered connectors (email, calendar, cloud drives) and skills (teaching Claude your way of working) into plugins in one directory — free plans included. It sounds like something new to learn, but it's the opposite: where you once configured each piece separately, one plugin now installs the skill and its connections together. If you're curious, browse the Plugins page in Claude and add one that looks handy; if not, you lose nothing — your old connectors and skills are still there."
-   },
-   "src": "https://dev.to/fathomnews/chatgpt-rival-claude-gets-an-app-store-with-10000-add-ons-3jee"
   }
  ]
 }
