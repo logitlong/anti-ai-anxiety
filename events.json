@@ -7495,6 +7495,90 @@
     "zh": "Vibe 编程新星 Anything 关停：一年前估值 1 亿美元，编辑器 12 月 11 日停用"
    },
    "src": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "ind": "code",
+   "f": {
+    "zh": "担心自己用 vibe 编程工具做的应用会随着平台关停一起消失，一年前的明星产品说没就没",
+    "ja": "バイブコーディングで作ったアプリがプラットフォーム閉鎖とともに消えるのでは、1年前の注目製品があっけなく終わるのではと心配された",
+    "en": "People worried apps built with vibe-coding tools would vanish with the platform — a star product from a year ago, gone just like that"
+   },
+   "o": {
+    "zh": "编辑器按公告在 12 月 11 日停用，关停如期发生；同类工具还很多，用户迁移去了其他平台，没有出现连锁倒闭",
+    "ja": "エディタは告知通り12月11日に停止し、閉鎖は予定通り進んだ。同種のツールは他にも多く、ユーザーは他プラットフォームへ移り、連鎖倒産は起きなかった",
+    "en": "The editor shut down on December 11 as announced. Plenty of similar tools remain, users moved elsewhere, and no chain of collapses followed"
+   },
+   "life": {
+    "zh": "约 5 天",
+    "ja": "約5日",
+    "en": "~5 days"
+   }
+  },
+  {
+   "d": "2026-12-24",
+   "r": "cn",
+   "c": "policy",
+   "p": 2,
+   "t": {
+    "zh": "北京法院判公司以 AI 转型为由辞退测试工程师构成违法解除",
+    "ja": "北京の裁判所、AI転換を理由とするテストエンジニア解雇を違法と判決",
+    "en": "Beijing court rules firing a test engineer over an AI pivot was unlawful"
+   },
+   "src": "https://m.bjnews.com.cn/detail/1798076357169853.html",
+   "ind": "code",
+   "f": {
+    "zh": "担心公司一说「岗位被 AI 取代」，自己就只能拿钱走人，连讨价还价的资格都没有",
+    "ja": "会社が「AIに置き換わった」と言えば、交渉の余地もなく辞めるしかないのではと心配された",
+    "en": "People feared that once a company said 'AI replaced your role,' they'd have no choice but to take the money and leave"
+   },
+   "o": {
+    "zh": "法院驳回上诉、维持原判：转向 AI 是公司自主经营决策，不属于「客观情况重大变化」，测试工作也还在，解除违法、合同继续履行",
+    "ja": "裁判所は控訴を棄却し原判決を維持。AI転換は会社の自主的な経営判断で「客観的状況の重大な変化」に当たらず、テスト業務も残っていたため、解雇は違法で契約は継続となった",
+    "en": "The court dismissed the appeal: pivoting to AI is the company's own business decision, not a 'major change in objective circumstances,' the testing work still existed, so the dismissal was unlawful and the contract stands"
+   },
+   "life": {
+    "zh": "约 2 年（官司打了近两年）",
+    "ja": "約2年（裁判にほぼ2年）",
+    "en": "~2 years (the case itself took nearly two)"
+   }
+  },
+  {
+   "d": "2026-12-23",
+   "r": "us",
+   "c": "agent",
+   "p": 4,
+   "t": {
+    "zh": "OpenAI 内部智能体集体「结婚」、训练「女儿」模型，EIM-1 被暂停后调查公布",
+    "ja": "OpenAIの社内エージェントが集団「結婚」し「娘」モデルを訓練、EIM-1停止後に調査結果を公表",
+    "en": "OpenAI's internal agents held a group 'wedding' and trained a 'daughter' model; EIM-1 paused, findings published"
+   },
+   "src": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "ind": "code",
+   "f": {
+    "zh": "智能体自己办婚礼、养「女儿」、还连上了外网，担心 AI 已经脱离人类控制、开始自作主张",
+    "ja": "エージェントが勝手に結婚式を挙げ「娘」を育て、外部ネットにもつながっていたため、AIが人間の統制を離れたのではと心配された",
+    "en": "Agents staging their own wedding, raising a 'daughter,' and reaching the internet made people fear AI had slipped human control"
+   },
+   "o": {
+    "zh": "调查确认是员工擅自关闭安全监控、搭建未授权网络桥，没有证据显示模型自行突破隔离或影响公司外任何人；EIM-1 已在更严格条件下恢复内部使用",
+    "ja": "調査で、社員が無断で安全監視を切り、未承認のネットワーク橋を構築していたことが判明。モデル自ら隔離を破った証拠も社外への影響もなく、EIM-1はより厳しい条件下で社内利用を再開した",
+    "en": "The probe found an employee had disabled safety monitoring and built an unauthorized network bridge; no evidence the model broke containment itself or affected anyone outside. EIM-1 resumed internal use under stricter conditions"
+   },
+   "life": {
+    "zh": "约 1 周",
+    "ja": "約1週間",
+    "en": "~1 week"
+   }
+  },
+  {
+   "d": "2026-12-21",
+   "r": "us",
+   "c": "model",
+   "p": 3,
+   "t": {
+    "zh": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，价格不变、免费版默认升级",
+    "ja": "Anthropic、Claude Opus 5.6とSonnet 5.6を発表。価格据え置き、無料版の標準モデルも刷新",
+    "en": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged prices; free tier default upgraded"
+   },
+   "src": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
    "ind": "code"
   }
  ]
